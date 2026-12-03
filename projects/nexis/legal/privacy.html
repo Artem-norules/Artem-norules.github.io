@@ -4,28 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Политика конфиденциальности — Nexis AI</title>
-    <meta name="theme-color" content="#09090b">
-    <link rel="icon" href="../icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Политика конфиденциальности Nexis AI.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexis-ai.ru/legal/privacy.html">
+    <meta name="author" content="Nexis AI">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Nexis AI">
+    <meta property="og:title" content="Политика конфиденциальности — Nexis AI">
+    <meta property="og:description" content="Политика конфиденциальности Nexis AI.">
+    <meta property="og:url" content="https://nexis-ai.ru/legal/privacy.html">
+    <link rel="icon" href="../icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/main.css">
 </head>
-<body class="bg-base">
+<body class="no-js">
 
 <header id="header" class="py-4">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="../index.html" class="flex items-center gap-2.5">
-            <img src="../icon.png" alt="Nexis AI" class="w-8 h-8 object-contain">
-            <span class="font-semibold text-[15px] tracking-tight text-white">Nexis<span class="text-accent">.</span>AI</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white"></span>
+            <span class="font-semibold text-[15px] tracking-tight text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden lg:flex items-center gap-8">
             <a href="../index.html" class="nav-tab">Главная</a>
             <a href="../features.html" class="nav-tab">Возможности</a>
             <a href="../news.html" class="nav-tab">Новости</a>
             <a href="../prices.html" class="nav-tab">Цены</a>
             <div class="dropdown">
-                <button class="nav-tab flex items-center gap-1.5">Справка <i class="fas fa-chevron-down text-[10px] opacity-60"></i></button>
+                <button type="button" class="nav-tab flex items-center gap-1.5">Справка <span class="text-[9px] opacity-60">▼</span></button>
                 <div class="dropdown-menu">
                     <a href="../help/api-keys.html" class="dropdown-item">API-ключи</a>
                     <a href="../help/commands.html" class="dropdown-item">Команды</a>
@@ -38,24 +52,24 @@
             </div>
         </nav>
         <div class="flex items-center gap-3">
-            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-4 py-2 text-sm">Получить доступ</a>
-            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400" aria-label="Меню"><i class="fas fa-bars"></i></button>
+            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"><span>Получить доступ</span></a>
+            <button id="navToggle" type="button" class="lg:hidden w-10 h-10 border border-white/20 flex items-center justify-center text-white" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span class="text-lg">≡</span></button>
         </div>
     </div>
 </header>
 
-<div id="mobileMenu">
+<div id="mobileMenu" aria-hidden="true">
     <div class="flex justify-between items-center mb-8">
-        <span class="text-sm font-medium text-zinc-400 uppercase">Меню</span>
-        <button id="closeMenuBtn" class="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400"><i class="fas fa-times"></i></button>
+        <span class="text-xs font-medium text-zinc-500 uppercase mono">Меню</span>
+        <button id="closeMenuBtn" type="button" class="w-9 h-9 border border-white/20 flex items-center justify-center text-white" aria-label="Закрыть меню">✕</button>
     </div>
-    <nav class="flex-1 space-y-1">
-        <a href="../index.html" class="mobile-link"><i class="fas fa-home w-5 opacity-60"></i> Главная</a>
-        <a href="../features.html" class="mobile-link"><i class="fas fa-desktop w-5 opacity-60"></i> Возможности</a>
-        <a href="../news.html" class="mobile-link"><i class="fas fa-newspaper w-5 opacity-60"></i> Новости</a>
-        <a href="../prices.html" class="mobile-link"><i class="fas fa-tags w-5 opacity-60"></i> Цены</a>
-        <div class="pt-3">
-            <div class="px-4 text-xs font-medium text-zinc-500 uppercase mb-2">Справка</div>
+    <nav class="flex-1">
+        <a href="../index.html" class="mobile-link">Главная</a>
+        <a href="../features.html" class="mobile-link">Возможности</a>
+        <a href="../news.html" class="mobile-link">Новости</a>
+        <a href="../prices.html" class="mobile-link">Цены</a>
+        <div class="pt-4">
+            <div class="px-2 text-[10px] font-medium text-zinc-500 uppercase mb-2 mono">Справка</div>
             <a href="../help/api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
             <a href="../help/commands.html" class="mobile-link mobile-sub">Команды</a>
             <a href="../help/plugins.html" class="mobile-link mobile-sub">Плагины</a>
@@ -65,10 +79,21 @@
             <a href="../help/license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
         </div>
     </nav>
+    <div class="pt-6 border-t border-white/10">
+        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm"><span>Получить доступ</span></a>
+    </div>
 </div>
 
 <main class="page-content">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+    <section class="page-hero">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <p class="section-kicker">Правовая информация</p>
+            <h1>Политика конфиденциальности</h1>
+        </div>
+    </section>
+    <section class="py-12 sm:py-16">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 prose">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
         <div class="prose">
             <p class="doc-meta">Редакция от 28 ноября 2026 года. Полный текст документа.</p>
 <p><strong>ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</strong></p>
@@ -122,17 +147,19 @@
 <p>Дата публикации: 28 ноября 2026 г.</p>
         </div>
     </div>
+        </div>
+    </section>
 </main>
 
 <footer>
     <div class="footer-main">
         <div class="footer-grid">
             <div>
-                <div class="footer-brand flex items-center gap-2.5">
-                    <img src="../icon.png" alt="" class="w-7 h-7 object-contain">
-                    <span class="font-semibold text-sm text-white">Nexis.AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-2 h-2 bg-white"></span>
+                    <span class="font-semibold text-sm text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
                 </div>
-                <p class="footer-copy">© 2026 Nexis AI.<br>Все права защищены.</p>
+                <p class="footer-copy">© <span id="year">2026</span> Nexis AI.<br>Все права защищены.</p>
             </div>
             <div class="footer-col">
                 <div class="footer-col-title">Продукт</div>
@@ -142,22 +169,22 @@
                 <a href="../prices.html">Цены</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Правовая информация</div>
-                <a href="offer.html">Публичная оферта</a>
-                <a href="terms.html">Пользовательское соглашение</a>
-                <a href="privacy.html">Политика конфиденциальности</a>
-                <a href="contacts.html">Реквизиты и контакты</a>
+                <div class="footer-col-title">Правовая</div>
+                <a href="../legal/offer.html">Оферта</a>
+                <a href="../legal/terms.html">Соглашение</a>
+                <a href="../legal/privacy.html">Конфиденциальность</a>
+                <a href="../legal/contacts.html">Контакты</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Ссылки на ресурсы</div>
-                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord</a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка</a>
+                <div class="footer-col-title">Ресурсы</div>
+                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord ↗</a>
+                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram ↗</a>
+                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка ↗</a>
             </div>
         </div>
     </div>
 </footer>
 
-<script src="../common.js"></script>
+<script src="../js/common.js"></script>
 </body>
 </html>

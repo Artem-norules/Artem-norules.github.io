@@ -3,118 +3,295 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>API-ключи — Nexis AI</title>
-    <meta name="theme-color" content="#09090b">
-    <link rel="icon" href="../icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>API-ключи — справка Nexis AI</title>
+    <meta name="description" content="Как подключить OpenAI, Gemini, Ollama и другие провайдеры в Nexis AI.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexis-ai.ru/help/api-keys.html">
+    <meta name="author" content="Nexis AI">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Nexis AI">
+    <meta property="og:title" content="API-ключи — справка Nexis AI">
+    <meta property="og:description" content="Как подключить OpenAI, Gemini, Ollama и другие провайдеры в Nexis AI.">
+    <meta property="og:url" content="https://nexis-ai.ru/help/api-keys.html">
+    <link rel="icon" href="../icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/main.css">
 </head>
-<body class="bg-base">
+<body class="no-js">
 
 <header id="header" class="py-4">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="../index.html" class="flex items-center gap-2.5">
-            <img src="../icon.png" alt="Nexis AI" class="w-8 h-8 object-contain">
-            <span class="font-semibold text-[15px] tracking-tight text-white">Nexis<span class="text-accent">.</span>AI</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white"></span>
+            <span class="font-semibold text-[15px] tracking-tight text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden lg:flex items-center gap-8">
             <a href="../index.html" class="nav-tab">Главная</a>
             <a href="../features.html" class="nav-tab">Возможности</a>
             <a href="../news.html" class="nav-tab">Новости</a>
             <a href="../prices.html" class="nav-tab">Цены</a>
             <div class="dropdown">
-                <button class="nav-tab active flex items-center gap-1.5">Справка <i class="fas fa-chevron-down text-[10px] opacity-60"></i></button>
+                <button type="button" class="nav-tab flex items-center gap-1.5">Справка <span class="text-[9px] opacity-60">▼</span></button>
                 <div class="dropdown-menu">
-                    <a href="api-keys.html" class="dropdown-item">API-ключи</a>
-                    <a href="commands.html" class="dropdown-item">Команды</a>
-                    <a href="plugins.html" class="dropdown-item">Плагины</a>
-                    <a href="voice.html" class="dropdown-item">Голос и микрофон</a>
-                    <a href="mobile.html" class="dropdown-item">Мобильное управление</a>
-                    <a href="install.html" class="dropdown-item">Установка</a>
-                    <a href="license.html" class="dropdown-item">Лицензия и вход</a>
+                    <a href="../help/api-keys.html" class="dropdown-item">API-ключи</a>
+                    <a href="../help/commands.html" class="dropdown-item">Команды</a>
+                    <a href="../help/plugins.html" class="dropdown-item">Плагины</a>
+                    <a href="../help/voice.html" class="dropdown-item">Голос и микрофон</a>
+                    <a href="../help/mobile.html" class="dropdown-item">Мобильное управление</a>
+                    <a href="../help/install.html" class="dropdown-item">Установка</a>
+                    <a href="../help/license.html" class="dropdown-item">Лицензия и вход</a>
                 </div>
             </div>
         </nav>
         <div class="flex items-center gap-3">
-            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-4 py-2 text-sm">Получить доступ</a>
-            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400" aria-label="Меню"><i class="fas fa-bars"></i></button>
+            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"><span>Получить доступ</span></a>
+            <button id="navToggle" type="button" class="lg:hidden w-10 h-10 border border-white/20 flex items-center justify-center text-white" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span class="text-lg">≡</span></button>
         </div>
     </div>
 </header>
 
-<div id="mobileMenu">
+<div id="mobileMenu" aria-hidden="true">
     <div class="flex justify-between items-center mb-8">
-        <span class="text-sm font-medium text-zinc-400 uppercase">Меню</span>
-        <button id="closeMenuBtn" class="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400"><i class="fas fa-times"></i></button>
+        <span class="text-xs font-medium text-zinc-500 uppercase mono">Меню</span>
+        <button id="closeMenuBtn" type="button" class="w-9 h-9 border border-white/20 flex items-center justify-center text-white" aria-label="Закрыть меню">✕</button>
     </div>
-    <nav class="flex-1 space-y-1">
-        <a href="../index.html" class="mobile-link"><i class="fas fa-home w-5 opacity-60"></i> Главная</a>
-        <a href="../features.html" class="mobile-link"><i class="fas fa-desktop w-5 opacity-60"></i> Возможности</a>
-        <a href="../news.html" class="mobile-link"><i class="fas fa-newspaper w-5 opacity-60"></i> Новости</a>
-        <a href="../prices.html" class="mobile-link"><i class="fas fa-tags w-5 opacity-60"></i> Цены</a>
-        <div class="pt-3">
-            <div class="px-4 text-xs font-medium text-zinc-500 uppercase mb-2">Справка</div>
-            <a href="api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
-            <a href="commands.html" class="mobile-link mobile-sub">Команды</a>
-            <a href="plugins.html" class="mobile-link mobile-sub">Плагины</a>
-            <a href="voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
-            <a href="mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
-            <a href="install.html" class="mobile-link mobile-sub">Установка</a>
-            <a href="license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
+    <nav class="flex-1">
+        <a href="../index.html" class="mobile-link">Главная</a>
+        <a href="../features.html" class="mobile-link">Возможности</a>
+        <a href="../news.html" class="mobile-link">Новости</a>
+        <a href="../prices.html" class="mobile-link">Цены</a>
+        <div class="pt-4">
+            <div class="px-2 text-[10px] font-medium text-zinc-500 uppercase mb-2 mono">Справка</div>
+            <a href="../help/api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
+            <a href="../help/commands.html" class="mobile-link mobile-sub">Команды</a>
+            <a href="../help/plugins.html" class="mobile-link mobile-sub">Плагины</a>
+            <a href="../help/voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
+            <a href="../help/mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
+            <a href="../help/install.html" class="mobile-link mobile-sub">Установка</a>
+            <a href="../help/license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
         </div>
     </nav>
+    <div class="pt-6 border-t border-white/10">
+        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm"><span>Получить доступ</span></a>
+    </div>
 </div>
 
 <main class="page-content">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
-        <div class="prose">
-            <p class="text-accent text-xs font-medium uppercase tracking-wider mb-2">Справка</p>
+    <section class="page-hero" style="padding-bottom: 2rem;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <p class="section-kicker">Справка</p>
             <h1>API-ключи</h1>
-            <p class="doc-meta">Как подключить собственных провайдеров ИИ и не зависеть от лимитов чужих ключей.</p>
+        </div>
+    </section>
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="help-layout">
+        <aside class="help-sidebar">
+            <div class="help-page-title">API-ключи</div>
+            <nav class="help-toc" role="tablist" aria-label="Разделы">
+                <button type="button" class="help-toc-item active" data-panel="what-is" role="tab" aria-selected="true">Что такое API-ключи</button>
+                <button type="button" class="help-toc-item" data-panel="why-needed" role="tab" aria-selected="false">Зачем они нужны</button>
+                <button type="button" class="help-toc-item" data-panel="providers" role="tab" aria-selected="false">Провайдеры</button>
+                <button type="button" class="help-toc-item" data-panel="where-get" role="tab" aria-selected="false">Где взять ключ</button>
+                <button type="button" class="help-toc-item" data-panel="add-key" role="tab" aria-selected="false">Как добавить</button>
+                <button type="button" class="help-toc-item" data-panel="security" role="tab" aria-selected="false">Безопасность</button>
+                <button type="button" class="help-toc-item" data-panel="limits" role="tab" aria-selected="false">Лимиты</button>
+                <button type="button" class="help-toc-item" data-panel="troubleshoot" role="tab" aria-selected="false">Ошибки</button>
+            </nav>
+        </aside>
+        <div class="help-panels">
+            <div class="help-panel active" data-panel="what-is" role="tabpanel">
+                <div class="prose">
+                    <h1>Что такое API-ключи</h1>
+                    <p class="doc-meta">Базовое понимание: чем ключ провайдера отличается от ключа Nexis.</p>
+                    <p>API-ключ — это ваш личный «пропуск» к сервису искусственного интеллекта: Google Gemini, OpenAI, Groq и другим. Когда вы пишете ассистенту в чат или говорите голосом, Nexis отправляет запрос к выбранному сервису. Без ключа облачная модель не ответит.</p>
+                    <p>Важно не путать два разных ключа:</p>
+                    <ul>
+                        <li><strong>Ключ активации Nexis</strong> (из Telegram-бота) — открывает саму программу и лицензию на этом компьютере.</li>
+                        <li><strong>API-ключ провайдера ИИ</strong> — нужен уже внутри программы, чтобы ассистент мог думать, отвечать и вызывать инструменты.</li>
+                    </ul>
+                    <div class="help-note"><strong>Коротко:</strong> лицензия Nexis ≠ подписка на Gemini/OpenAI. Для ответов ИИ почти всегда нужен свой ключ у провайдера (или локальная модель без ключа).</div>
+                    <p>Ключ выглядит как длинная строка символов. Её выдаёт сайт провайдера в личном кабинете. Nexis хранит ключ у вас на компьютере и не показывает его в обычных логах.</p>
 
-            <h2>Зачем нужны свои ключи</h2>
-            <p>Nexis AI работает с несколькими провайдерами. Свои ключи дают контроль над расходами, моделями и скоростью, а также позволяют использовать локальный Ollama без интернета.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="why-needed" role="tabpanel">
+                <div class="prose">
+                    <h1>Зачем нужны API-ключи</h1>
+                    <p class="doc-meta">Что перестанет работать без ключа и что от него зависит.</p>
+                    <p>Без рабочего ключа (и без локальной модели) ассистент не сможет генерировать ответы. Затронуты:</p>
+                    <ul>
+                        <li>чат и голосовые ответы;</li>
+                        <li>умные действия: «открой…», «узнай погоду», сценарии с участием ИИ;</li>
+                        <li>качество и стиль ответа — они зависят от выбранной модели у провайдера.</li>
+                    </ul>
+                    <h2>Свой ключ — это контроль</h2>
+                    <p>Вы сами выбираете сервис, модель и видите расход в кабинете провайдера. Не зависите от общего «чужого» лимита, если он когда-либо использовался в тестовых сборках.</p>
+                    <h2>Локальная альтернатива</h2>
+                    <p>Если не хотите облако — можно использовать модели на своём ПК (Ollama). Ключ тогда не нужен, но понадобятся ресурсы компьютера и установка отдельного приложения Ollama.</p>
+                    <div class="help-note">Подобрать провайдера удобно так: нужен быстрый бесплатный старт — часто берут Gemini или Groq; нужна привычная экосистема OpenAI — их ключ; нужна приватность без интернета — Ollama.</div>
 
-            <h2>Поддерживаемые провайдеры</h2>
-            <ul>
-                <li><strong>Gemini</strong> — Google GenAI SDK. Ключ: <code>GEMINI_API_KEY</code>.</li>
-                <li><strong>OpenAI-compatible</strong> — OpenAI, Groq, Together и любой endpoint с совместимым API. В настройках указываются base URL и модель.</li>
-                <li><strong>Ollama</strong> — локальный сервер (по умолчанию <code>http://127.0.0.1:11434</code>). Ключ не требуется.</li>
-            </ul>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="providers" role="tabpanel">
+                <div class="prose">
+                    <h1>Поддерживаемые провайдеры</h1>
+                    <p class="doc-meta">Какие сервисы можно выбрать в настройках Nexis.</p>
+                    <h2>Gemini (Google)</h2>
+                    <p>Облачные модели Google. Нужен ключ из Google AI Studio. Хорошо подходит для повседневных ответов на русском и вызова инструментов.</p>
+                    <h2>OpenAI-совместимые сервисы</h2>
+                    <p>Сюда входят OpenAI и другие площадки с похожим API (например Groq). В настройках обычно указывают:</p>
+                    <ul>
+                        <li>сам ключ;</li>
+                        <li>адрес API (если это не стандартный OpenAI);</li>
+                        <li>имя модели.</li>
+                    </ul>
+                    <p>Так можно подключить разные сервисы, не меняя логику ассистента.</p>
+                    <h2>Ollama (на вашем компьютере)</h2>
+                    <p>Модели работают локально. Ключ не требуется. Нужно, чтобы Ollama была запущена, а нужная модель скачана. Ответы не уходят в интернет к провайдеру — это плюс для приватности, но скорость зависит от вашего железа.</p>
+                    <div class="help-note">Переключать провайдера можно в любой момент в настройках ИИ. Активным всегда остаётся один выбранный вариант.</div>
 
-            <h2>Где хранить секреты</h2>
-            <p>Секреты <strong>не</strong> должны попадать в публичные конфиги. Используйте файл <code>.env</code> рядом с приложением (или переменные окружения):</p>
-            <pre><code>GEMINI_API_KEY=ваш_ключ
-# для OpenAI-compatible при необходимости:
-# OPENAI_API_KEY=...
-</code></pre>
-            <p>В интерфейсе: раздел настроек ИИ → выбор провайдера, base URL, модель. Значения из <code>.env</code> подхватываются автоматически.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="where-get" role="tabpanel">
+                <div class="prose">
+                    <h1>Где брать ключи</h1>
+                    <p class="doc-meta">Куда зайти и что примерно нажать у каждого типа провайдера.</p>
+                    <h2>Gemini</h2>
+                    <ol class="help-steps">
+                        <li>Откройте Google AI Studio в браузере (поиск по запросу «Google AI Studio»).</li>
+                        <li>Войдите аккаунтом Google.</li>
+                        <li>Найдите раздел API key / Create API key.</li>
+                        <li>Создайте ключ и сразу скопируйте его — полностью, без пробелов в начале и конце.</li>
+                    </ol>
+                    <h2>OpenAI</h2>
+                    <ol class="help-steps">
+                        <li>Зарегистрируйтесь на сайте OpenAI.</li>
+                        <li>Откройте кабинет API → API keys.</li>
+                        <li>Create secret key, скопируйте строку. Её показывают один раз — сохраните в надёжном месте.</li>
+                    </ol>
+                    <h2>Groq и похожие сервисы</h2>
+                    <p>Схема та же: регистрация → раздел Keys → создать ключ. В Nexis выберите OpenAI-совместимый режим и укажите адрес API из их документации (раздел Quickstart / API).</p>
+                    <h2>Ollama</h2>
+                    <p>Ключ не нужен. Установите Ollama с официального сайта, скачайте модель, оставьте Ollama запущенной и в Nexis выберите провайдера Ollama.</p>
+                    <div class="help-note">Названия кнопок у провайдеров иногда меняют. Ориентир — слова Key, API, Credentials в личном кабинете.</div>
 
-            <h2>Рекомендации</h2>
-            <ul>
-                <li>Для быстрых ответов удобен Groq (OpenAI-compatible endpoint).</li>
-                <li>Для приватности и офлайна — Ollama с подходящей моделью.</li>
-                <li>Системные инструкции (chat / voice) настраиваются отдельно и влияют на стиль ответов и вызов инструментов.</li>
-                <li>Не публикуйте ключи в скриншотах и логах. При утечке — сразу отзовите ключ у провайдера.</li>
-            </ul>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="add-key" role="tabpanel">
+                <div class="prose">
+                    <h1>Как добавить ключ в приложение</h1>
+                    <p class="doc-meta">Пошагово: от открытия настроек до проверки ответом в чате.</p>
+                    <ol class="help-steps">
+                        <li>Запустите Nexis AI и откройте настройки.</li>
+                        <li>Перейдите в раздел, связанный с ИИ / провайдером / API.</li>
+                        <li>Выберите провайдера: Gemini, OpenAI-совместимый или Ollama.</li>
+                        <li>Вставьте ключ в поле ключа. Для совместимых API при необходимости заполните адрес сервера и название модели.</li>
+                        <li>Сохраните изменения.</li>
+                        <li>Откройте чат и задайте короткий вопрос («Ответь одним словом: ок»). Если пришёл ответ — ключ работает.</li>
+                    </ol>
+                    <h2>Файл .env</h2>
+                    <p>Ключ можно прописать в файле <code>.env</code> рядом с программой, например:</p>
+                    <pre><code>GEMINI_API_KEY=ваш_ключ_сюда</code></pre>
+                    <p>После правки файла перезапустите Nexis. Значения из файла подхватываются при старте. Не присылайте этот файл в поддержку «как есть», если в нём есть секреты.</p>
+                    <div class="help-note"><strong>Проверка:</strong> ошибка про неверный ключ или 401 почти всегда значит опечатку, лишний пробел или уже отозванный ключ у провайдера.</div>
 
-            <h2>Проверка</h2>
-            <p>После сохранения настроек выполните короткий запрос в чате или голосом. В логах приложения можно увидеть выбранного провайдера и ошибки подключения (без вывода самого ключа).</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="security" role="tabpanel">
+                <div class="prose">
+                    <h1>Безопасность и хранение</h1>
+                    <p class="doc-meta">Как не «засветить» ключ и что делать при утечке.</p>
+                    <p>Ключ равен доступу к вашему кабинету провайдера в пределах выданных прав. Им могут израсходовать вашу квоту или баланс.</p>
+                    <h2>Правила</h2>
+                    <ul>
+                        <li>Не публикуйте ключ в Discord, Telegram, на скриншотах и в видео.</li>
+                        <li>Не кладите ключ в общедоступные папки и облачные «общие» ссылки.</li>
+                        <li>Не пересылайте целиком файл <code>.env</code> и логи, если не уверены, что секретов там нет.</li>
+                        <li>На своём ПК ключ остаётся локально; не устанавливайте Nexis на чужой компьютер под своим ключом «на минутку».</li>
+                    </ul>
+                    <h2>Если ключ мог увидеть кто-то ещё</h2>
+                    <ol class="help-steps">
+                        <li>Зайдите в кабинет провайдера.</li>
+                        <li>Удалите или отзовите старый ключ.</li>
+                        <li>Создайте новый и пропишите его в Nexis.</li>
+                        <li>Проверьте историю использования API — не было ли чужих запросов.</li>
+                    </ol>
+                    <div class="help-note">Nexis не просит присылать API-ключ в бота или на почту поддержки. Если кто-то просит ключ «для проверки» — это не официальная поддержка.</div>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="limits" role="tabpanel">
+                <div class="prose">
+                    <h1>Лимиты и биллинг</h1>
+                    <p class="doc-meta">Почему ответы могут пропасть при «живом» ключе.</p>
+                    <p>У облачных провайдеров есть бесплатные лимиты и платные тарифы. Когда лимит кончается, API начинает отвечать ошибкой квоты — в Nexis это выглядит как сбой генерации.</p>
+                    <h2>Что проверить</h2>
+                    <ul>
+                        <li>кабинет провайдера: остаток квоты, статус биллинга, блокировка аккаунта;</li>
+                        <li>не включена ли слишком «дорогая» модель для вашего тарифа;</li>
+                        <li>нет ли у провайдера дневного/минутного ограничения на число запросов.</li>
+                    </ul>
+                    <h2>Локальные модели</h2>
+                    <p>Ollama не списывает деньги провайдеру, но нагружает процессор или видеокарту. На слабом ПК ответы будут медленнее — это нормально.</p>
+                    <div class="help-note">Если ключ верный, а ответы пропали внезапно — в первую очередь смотрите квоту и статус оплаты у провайдера, а не переустанавливайте Nexis.</div>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="troubleshoot" role="tabpanel">
+                <div class="prose">
+                    <h1>Ошибки и решения</h1>
+                    <p class="doc-meta">Типичные сообщения и что сделать.</p>
+                    <h2>«Неверный ключ», 401, 403</h2>
+                    <ul>
+                        <li>Скопируйте ключ заново, без пробелов и переносов.</li>
+                        <li>Убедитесь, что ключ не удалён в кабинете провайдера.</li>
+                        <li>Для OpenAI-совместимых проверьте, что адрес API и модель указаны верно.</li>
+                    </ul>
+                    <h2>«Нет квоты», rate limit, billing</h2>
+                    <ul>
+                        <li>Подождите сброса лимита или пополните баланс / смените план.</li>
+                        <li>Временно выберите другую модель или провайдера.</li>
+                    </ul>
+                    <h2>Ollama не отвечает</h2>
+                    <ul>
+                        <li>Ollama должна быть запущена на этом же компьютере.</li>
+                        <li>Модель должна быть скачана (имя в Nexis совпадает с установленной).</li>
+                        <li>Перезапустите Ollama и Nexis после установки модели.</li>
+                    </ul>
+                    <h2>Долго думает или тишина</h2>
+                    <ul>
+                        <li>Проверьте интернет для облачных провайдеров.</li>
+                        <li>Упростите запрос и отключите лишние тяжёлые опции.</li>
+                        <li>Загляните в логи приложения — там часто есть текст ошибки без самого ключа.</li>
+                    </ul>
+                    <div class="help-note">Если ничего не помогло, напишите в поддержку Nexis: укажите провайдера, примерное время сбоя и текст ошибки <em>без</em> вставки ключа.</div>
+
+                </div>
+            </div>
         </div>
     </div>
+        </div>
+    </section>
 </main>
 
 <footer>
     <div class="footer-main">
         <div class="footer-grid">
             <div>
-                <div class="footer-brand flex items-center gap-2.5">
-                    <img src="../icon.png" alt="" class="w-7 h-7 object-contain">
-                    <span class="font-semibold text-sm text-white">Nexis.AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-2 h-2 bg-white"></span>
+                    <span class="font-semibold text-sm text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
                 </div>
-                <p class="footer-copy">© 2026 Nexis AI.<br>Все права защищены.</p>
+                <p class="footer-copy">© <span id="year">2026</span> Nexis AI.<br>Все права защищены.</p>
             </div>
             <div class="footer-col">
                 <div class="footer-col-title">Продукт</div>
@@ -124,22 +301,22 @@
                 <a href="../prices.html">Цены</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Правовая информация</div>
-                <a href="../legal/offer.html">Публичная оферта</a>
-                <a href="../legal/terms.html">Пользовательское соглашение</a>
-                <a href="../legal/privacy.html">Политика конфиденциальности</a>
-                <a href="../legal/contacts.html">Реквизиты и контакты</a>
+                <div class="footer-col-title">Правовая</div>
+                <a href="../legal/offer.html">Оферта</a>
+                <a href="../legal/terms.html">Соглашение</a>
+                <a href="../legal/privacy.html">Конфиденциальность</a>
+                <a href="../legal/contacts.html">Контакты</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Ссылки на ресурсы</div>
-                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord</a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка</a>
+                <div class="footer-col-title">Ресурсы</div>
+                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord ↗</a>
+                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram ↗</a>
+                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка ↗</a>
             </div>
         </div>
     </div>
 </footer>
 
-<script src="../common.js"></script>
+<script src="../js/common.js"></script>
 </body>
 </html>

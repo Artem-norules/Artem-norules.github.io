@@ -3,111 +3,248 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Мобильное управление — Nexis AI</title>
-    <meta name="theme-color" content="#09090b">
-    <link rel="icon" href="../icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Мобильное управление — справка Nexis AI</title>
+    <meta name="description" content="Управление компьютером с телефона через Nexis AI.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexis-ai.ru/help/mobile.html">
+    <meta name="author" content="Nexis AI">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Nexis AI">
+    <meta property="og:title" content="Мобильное управление — справка Nexis AI">
+    <meta property="og:description" content="Управление компьютером с телефона через Nexis AI.">
+    <meta property="og:url" content="https://nexis-ai.ru/help/mobile.html">
+    <link rel="icon" href="../icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/main.css">
 </head>
-<body class="bg-base">
+<body class="no-js">
 
 <header id="header" class="py-4">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="../index.html" class="flex items-center gap-2.5">
-            <img src="../icon.png" alt="Nexis AI" class="w-8 h-8 object-contain">
-            <span class="font-semibold text-[15px] tracking-tight text-white">Nexis<span class="text-accent">.</span>AI</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white"></span>
+            <span class="font-semibold text-[15px] tracking-tight text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden lg:flex items-center gap-8">
             <a href="../index.html" class="nav-tab">Главная</a>
             <a href="../features.html" class="nav-tab">Возможности</a>
             <a href="../news.html" class="nav-tab">Новости</a>
             <a href="../prices.html" class="nav-tab">Цены</a>
             <div class="dropdown">
-                <button class="nav-tab active flex items-center gap-1.5">Справка <i class="fas fa-chevron-down text-[10px] opacity-60"></i></button>
+                <button type="button" class="nav-tab flex items-center gap-1.5">Справка <span class="text-[9px] opacity-60">▼</span></button>
                 <div class="dropdown-menu">
-                    <a href="api-keys.html" class="dropdown-item">API-ключи</a>
-                    <a href="commands.html" class="dropdown-item">Команды</a>
-                    <a href="plugins.html" class="dropdown-item">Плагины</a>
-                    <a href="voice.html" class="dropdown-item">Голос и микрофон</a>
-                    <a href="mobile.html" class="dropdown-item">Мобильное управление</a>
-                    <a href="install.html" class="dropdown-item">Установка</a>
-                    <a href="license.html" class="dropdown-item">Лицензия и вход</a>
+                    <a href="../help/api-keys.html" class="dropdown-item">API-ключи</a>
+                    <a href="../help/commands.html" class="dropdown-item">Команды</a>
+                    <a href="../help/plugins.html" class="dropdown-item">Плагины</a>
+                    <a href="../help/voice.html" class="dropdown-item">Голос и микрофон</a>
+                    <a href="../help/mobile.html" class="dropdown-item">Мобильное управление</a>
+                    <a href="../help/install.html" class="dropdown-item">Установка</a>
+                    <a href="../help/license.html" class="dropdown-item">Лицензия и вход</a>
                 </div>
             </div>
         </nav>
         <div class="flex items-center gap-3">
-            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-4 py-2 text-sm">Получить доступ</a>
-            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400" aria-label="Меню"><i class="fas fa-bars"></i></button>
+            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"><span>Получить доступ</span></a>
+            <button id="navToggle" type="button" class="lg:hidden w-10 h-10 border border-white/20 flex items-center justify-center text-white" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span class="text-lg">≡</span></button>
         </div>
     </div>
 </header>
 
-<div id="mobileMenu">
+<div id="mobileMenu" aria-hidden="true">
     <div class="flex justify-between items-center mb-8">
-        <span class="text-sm font-medium text-zinc-400 uppercase">Меню</span>
-        <button id="closeMenuBtn" class="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400"><i class="fas fa-times"></i></button>
+        <span class="text-xs font-medium text-zinc-500 uppercase mono">Меню</span>
+        <button id="closeMenuBtn" type="button" class="w-9 h-9 border border-white/20 flex items-center justify-center text-white" aria-label="Закрыть меню">✕</button>
     </div>
-    <nav class="flex-1 space-y-1">
-        <a href="../index.html" class="mobile-link"><i class="fas fa-home w-5 opacity-60"></i> Главная</a>
-        <a href="../features.html" class="mobile-link"><i class="fas fa-desktop w-5 opacity-60"></i> Возможности</a>
-        <a href="../news.html" class="mobile-link"><i class="fas fa-newspaper w-5 opacity-60"></i> Новости</a>
-        <a href="../prices.html" class="mobile-link"><i class="fas fa-tags w-5 opacity-60"></i> Цены</a>
-        <div class="pt-3">
-            <div class="px-4 text-xs font-medium text-zinc-500 uppercase mb-2">Справка</div>
-            <a href="api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
-            <a href="commands.html" class="mobile-link mobile-sub">Команды</a>
-            <a href="plugins.html" class="mobile-link mobile-sub">Плагины</a>
-            <a href="voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
-            <a href="mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
-            <a href="install.html" class="mobile-link mobile-sub">Установка</a>
-            <a href="license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
+    <nav class="flex-1">
+        <a href="../index.html" class="mobile-link">Главная</a>
+        <a href="../features.html" class="mobile-link">Возможности</a>
+        <a href="../news.html" class="mobile-link">Новости</a>
+        <a href="../prices.html" class="mobile-link">Цены</a>
+        <div class="pt-4">
+            <div class="px-2 text-[10px] font-medium text-zinc-500 uppercase mb-2 mono">Справка</div>
+            <a href="../help/api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
+            <a href="../help/commands.html" class="mobile-link mobile-sub">Команды</a>
+            <a href="../help/plugins.html" class="mobile-link mobile-sub">Плагины</a>
+            <a href="../help/voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
+            <a href="../help/mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
+            <a href="../help/install.html" class="mobile-link mobile-sub">Установка</a>
+            <a href="../help/license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
         </div>
     </nav>
+    <div class="pt-6 border-t border-white/10">
+        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm"><span>Получить доступ</span></a>
+    </div>
 </div>
 
 <main class="page-content">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
-        <div class="prose">
-            <p class="text-accent text-xs font-medium uppercase tracking-wider mb-2">Справка</p>
+    <section class="page-hero" style="padding-bottom: 2rem;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <p class="section-kicker">Справка</p>
             <h1>Мобильное управление</h1>
-            <p class="doc-meta">Управление ПК с телефона через защищённый туннель.</p>
+        </div>
+    </section>
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="help-layout">
+        <aside class="help-sidebar">
+            <div class="help-page-title">Мобильное управление</div>
+            <nav class="help-toc" role="tablist" aria-label="Разделы">
+                <button type="button" class="help-toc-item active" data-panel="what-is" role="tab" aria-selected="true">Что это</button>
+                <button type="button" class="help-toc-item" data-panel="enable" role="tab" aria-selected="false">Включение на ПК</button>
+                <button type="button" class="help-toc-item" data-panel="connect" role="tab" aria-selected="false">Подключение</button>
+                <button type="button" class="help-toc-item" data-panel="features" role="tab" aria-selected="false">Возможности</button>
+                <button type="button" class="help-toc-item" data-panel="sessions" role="tab" aria-selected="false">Сессии</button>
+                <button type="button" class="help-toc-item" data-panel="safety" role="tab" aria-selected="false">Безопасность</button>
+                <button type="button" class="help-toc-item" data-panel="tips" role="tab" aria-selected="false">Советы</button>
+                <button type="button" class="help-toc-item" data-panel="troubleshoot" role="tab" aria-selected="false">Не подключается</button>
+            </nav>
+        </aside>
+        <div class="help-panels">
+            <div class="help-panel active" data-panel="what-is" role="tabpanel">
+                <div class="prose">
 
-            <h2>Как это работает</h2>
-            <p>На компьютере поднимается локальный веб-сервер (Flask). Для доступа из интернета используется <strong>ngrok</strong> (или прямой доступ в локальной сети). На телефоне открывается страница по ссылке; вход защищён PIN-кодом.</p>
+                    <h1>Мобильное управление</h1>
+                    <p class="doc-meta">Телефон как пульт: команды выполняются на вашем ПК.</p>
+                    <p>На компьютере запущен Nexis, на телефоне открыта панель управления. Вы нажимаете кнопки или отправляете текст — действие выполняется на ПК. Телефон сам по себе программы Windows не запускает: он только передаёт ваши указания.</p>
+                    <p>Так удобно с дивана поставить музыку на паузу, запустить сохранённую команду или попросить ассистента что-то сделать, не подходя к столу.</p>
+                    <div class="help-note">Пока служба на ПК выключена или компьютер спит, с телефона подключиться нельзя.</div>
 
-            <h2>Включение</h2>
-            <ol>
-                <li>В настройках включите мобильный доступ.</li>
-                <li>Задайте PIN (хранится в конфигурации).</li>
-                <li>При необходимости включите ngrok и укажите порт.</li>
-                <li>Отсканируйте QR или скопируйте URL на телефон.</li>
-            </ol>
-            <p>Можно включить автозапуск сервера вместе с приложением.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="enable" role="tabpanel">
+                <div class="prose">
 
-            <h2>Возможности</h2>
-            <p>Удалённые команды, быстрые действия, статус системы — в рамках того, что отдаёт API ассистента. Это не полноценный удалённый рабочий стол, а удобный пульт для частых операций.</p>
+                    <h1>Как включить на компьютере</h1>
+                    <p class="doc-meta">Настройки Nexis → мобильное управление.</p>
+                    <ol class="help-steps">
+                        <li>Откройте настройки и найдите раздел мобильного управления (мобильная версия / remote).</li>
+                        <li>Придумайте PIN-код: его введёте на телефоне. Не используйте слишком простой набор вроде 0000, если планируете доступ не только из дома.</li>
+                        <li>Запустите службу кнопкой старта.</li>
+                        <li>Посмотрите на экране адрес для подключения и подсказки. При наличии QR-кода его можно отсканировать телефоном.</li>
+                        <li>Если нужен доступ не только из домашней Wi‑Fi, включите удалённый доступ отдельным переключателем в том же разделе и дождитесь обновления адреса.</li>
+                    </ol>
+                    <p>Оставьте Nexis запущенным — при полном закрытии программы доступ с телефона прекратится.</p>
 
-            <h2>Безопасность</h2>
-            <ul>
-                <li>Не сообщайте PIN и публичный URL посторонним.</li>
-                <li>Отключайте мобильный доступ, когда он не нужен.</li>
-                <li>В публичных сетях предпочитайте ngrok с ограниченным временем жизни сессии.</li>
-            </ul>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="connect" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Как подключиться с телефона</h1>
+                    <p class="doc-meta">Браузер или оболочка-приложение — суть одна.</p>
+                    <h2>Домашняя сеть</h2>
+                    <ol class="help-steps">
+                        <li>Подключите телефон к той же Wi‑Fi, что и компьютер.</li>
+                        <li>Откройте в браузере адрес, который показал Nexis (или отсканируйте QR).</li>
+                        <li>Введите PIN.</li>
+                        <li>После успешного входа откроется панель: команды, чат, статус — в зависимости от версии.</li>
+                    </ol>
+                    <h2>Из другой сети</h2>
+                    <p>Включите на ПК удалённый доступ, возьмите актуальный адрес с экрана настроек и откройте его на телефоне (мобильный интернет или другой Wi‑Fi). PIN тот же.</p>
+                    <div class="help-note">Гостевой режим Wi‑Fi у роутера часто «изолирует» устройства друг от друга. Если локально не коннектится — проверьте, не в гостевой сети ли телефон.</div>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="features" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Что можно делать с телефона</h1>
+                    <p class="doc-meta">Типичный набор панели.</p>
+                    <ul>
+                        <li>отправить текстовую команду ассистенту и увидеть ответ;</li>
+                        <li>запустить сохранённые на ПК команды (макросы);</li>
+                        <li>базовые действия вроде громкости или горячих клавиш — если они вынесены на панель;</li>
+                        <li>посмотреть, что ПК онлайн, и недавние действия с телефона;</li>
+                        <li>завершить сессию, когда закончили.</li>
+                    </ul>
+                    <p>Точный набор кнопок зависит от версии панели; логика всегда одна — всё исполняется на компьютере под вашим пользователем Windows.</p>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="sessions" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Сессии и выход</h1>
+                    <p class="doc-meta">Чтобы не вводить PIN каждые две минуты — и чтобы отозвать доступ.</p>
+                    <p>После ввода PIN создаётся сессия: телефон запоминается на время. Можно пользоваться панелью, не вводя код снова и снова.</p>
+                    <p>Если телефон потерян или PIN мог увидеть кто-то ещё:</p>
+                    <ul>
+                        <li>выйдите из панели на самом устройстве, если оно ещё у вас;</li>
+                        <li>в списке сессий завершите лишние;</li>
+                        <li>смените PIN в настройках на ПК;</li>
+                        <li>при необходимости остановите службу мобильного доступа полностью.</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="safety" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Безопасность</h1>
+                    <p class="doc-meta">Телефон с доступом ≈ человек за вашим столом.</p>
+                    <ul>
+                        <li>сложный PIN, разные для важных сервисов;</li>
+                        <li>удалённый доступ — только когда нужен, не «всегда на всякий случай»;</li>
+                        <li>не открывайте панель на чужом телефоне и не сохраняйте PIN в публичных заметках;</li>
+                        <li>после работы в чужой сети завершайте сессию;</li>
+                        <li>помните, что команда «выключи ПК» или ввод текста реально затронет ваш компьютер.</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="tips" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Советы по стабильной работе</h1>
+                    <ul>
+                        <li>Сначала отладьте подключение дома в одной Wi‑Fi.</li>
+                        <li>Для постоянного удалённого доступа ПК не должен уходить в глубокий сон.</li>
+                        <li>Важные сценарии сначала проверьте в десктопе, потом вызывайте с телефона.</li>
+                        <li>Обновили Nexis — перепроверьте, что служба мобильного доступа снова запущена.</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="troubleshoot" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Если не подключается</h1>
+                    <p class="doc-meta">Идите по списку сверху вниз.</p>
+                    <ul>
+                        <li>служба на ПК запущена, Nexis не закрыт;</li>
+                        <li>PIN совпадает с тем, что в настройках (раскладка, лишние пробелы);</li>
+                        <li>для локального режима — одна Wi‑Fi, не гостевая сеть;</li>
+                        <li>адрес на экране актуален (после включения удалённого доступа он мог измениться);</li>
+                        <li>брандмауэр Windows не блокирует Nexis — при первом запуске службы подтвердите доступ;</li>
+                        <li>попробуйте другой браузер на телефоне или режим инкогнито без старых вкладок.</li>
+                    </ul>
+                    <div class="help-note">Ошибка сети в логах бота Telegram и «не открывается панель с телефона» — разные истории. Здесь речь только про связь телефона с Nexis на ПК.</div>
+
+                </div>
+            </div>
         </div>
     </div>
+        </div>
+    </section>
 </main>
 
 <footer>
     <div class="footer-main">
         <div class="footer-grid">
             <div>
-                <div class="footer-brand flex items-center gap-2.5">
-                    <img src="../icon.png" alt="" class="w-7 h-7 object-contain">
-                    <span class="font-semibold text-sm text-white">Nexis.AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-2 h-2 bg-white"></span>
+                    <span class="font-semibold text-sm text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
                 </div>
-                <p class="footer-copy">© 2026 Nexis AI.<br>Все права защищены.</p>
+                <p class="footer-copy">© <span id="year">2026</span> Nexis AI.<br>Все права защищены.</p>
             </div>
             <div class="footer-col">
                 <div class="footer-col-title">Продукт</div>
@@ -117,22 +254,22 @@
                 <a href="../prices.html">Цены</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Правовая информация</div>
-                <a href="../legal/offer.html">Публичная оферта</a>
-                <a href="../legal/terms.html">Пользовательское соглашение</a>
-                <a href="../legal/privacy.html">Политика конфиденциальности</a>
-                <a href="../legal/contacts.html">Реквизиты и контакты</a>
+                <div class="footer-col-title">Правовая</div>
+                <a href="../legal/offer.html">Оферта</a>
+                <a href="../legal/terms.html">Соглашение</a>
+                <a href="../legal/privacy.html">Конфиденциальность</a>
+                <a href="../legal/contacts.html">Контакты</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Ссылки на ресурсы</div>
-                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord</a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка</a>
+                <div class="footer-col-title">Ресурсы</div>
+                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord ↗</a>
+                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram ↗</a>
+                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка ↗</a>
             </div>
         </div>
     </div>
 </footer>
 
-<script src="../common.js"></script>
+<script src="../js/common.js"></script>
 </body>
 </html>

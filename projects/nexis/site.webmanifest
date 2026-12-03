@@ -1,0 +1,18 @@
+{
+  "name": "Nexis AI",
+  "short_name": "Nexis AI",
+  "description": "Голосовой ассистент для Windows: речь, чат, команды, плагины и управление с телефона.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

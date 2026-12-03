@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexis-ai.ru/sitemap.xml
+
+# Служебное (если появится)
+Disallow: /api/
+Disallow: /*.json$

@@ -3,117 +3,250 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Установка — Nexis AI</title>
-    <meta name="theme-color" content="#09090b">
-    <link rel="icon" href="../icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Установка — справка Nexis AI</title>
+    <meta name="description" content="Как скачать и установить Nexis AI на Windows 10 и 11.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexis-ai.ru/help/install.html">
+    <meta name="author" content="Nexis AI">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Nexis AI">
+    <meta property="og:title" content="Установка — справка Nexis AI">
+    <meta property="og:description" content="Как скачать и установить Nexis AI на Windows 10 и 11.">
+    <meta property="og:url" content="https://nexis-ai.ru/help/install.html">
+    <link rel="icon" href="../icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/main.css">
 </head>
-<body class="bg-base">
+<body class="no-js">
 
 <header id="header" class="py-4">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="../index.html" class="flex items-center gap-2.5">
-            <img src="../icon.png" alt="Nexis AI" class="w-8 h-8 object-contain">
-            <span class="font-semibold text-[15px] tracking-tight text-white">Nexis<span class="text-accent">.</span>AI</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white"></span>
+            <span class="font-semibold text-[15px] tracking-tight text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden lg:flex items-center gap-8">
             <a href="../index.html" class="nav-tab">Главная</a>
             <a href="../features.html" class="nav-tab">Возможности</a>
             <a href="../news.html" class="nav-tab">Новости</a>
             <a href="../prices.html" class="nav-tab">Цены</a>
             <div class="dropdown">
-                <button class="nav-tab active flex items-center gap-1.5">Справка <i class="fas fa-chevron-down text-[10px] opacity-60"></i></button>
+                <button type="button" class="nav-tab flex items-center gap-1.5">Справка <span class="text-[9px] opacity-60">▼</span></button>
                 <div class="dropdown-menu">
-                    <a href="api-keys.html" class="dropdown-item">API-ключи</a>
-                    <a href="commands.html" class="dropdown-item">Команды</a>
-                    <a href="plugins.html" class="dropdown-item">Плагины</a>
-                    <a href="voice.html" class="dropdown-item">Голос и микрофон</a>
-                    <a href="mobile.html" class="dropdown-item">Мобильное управление</a>
-                    <a href="install.html" class="dropdown-item">Установка</a>
-                    <a href="license.html" class="dropdown-item">Лицензия и вход</a>
+                    <a href="../help/api-keys.html" class="dropdown-item">API-ключи</a>
+                    <a href="../help/commands.html" class="dropdown-item">Команды</a>
+                    <a href="../help/plugins.html" class="dropdown-item">Плагины</a>
+                    <a href="../help/voice.html" class="dropdown-item">Голос и микрофон</a>
+                    <a href="../help/mobile.html" class="dropdown-item">Мобильное управление</a>
+                    <a href="../help/install.html" class="dropdown-item">Установка</a>
+                    <a href="../help/license.html" class="dropdown-item">Лицензия и вход</a>
                 </div>
             </div>
         </nav>
         <div class="flex items-center gap-3">
-            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-4 py-2 text-sm">Получить доступ</a>
-            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400" aria-label="Меню"><i class="fas fa-bars"></i></button>
+            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"><span>Получить доступ</span></a>
+            <button id="navToggle" type="button" class="lg:hidden w-10 h-10 border border-white/20 flex items-center justify-center text-white" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span class="text-lg">≡</span></button>
         </div>
     </div>
 </header>
 
-<div id="mobileMenu">
+<div id="mobileMenu" aria-hidden="true">
     <div class="flex justify-between items-center mb-8">
-        <span class="text-sm font-medium text-zinc-400 uppercase">Меню</span>
-        <button id="closeMenuBtn" class="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400"><i class="fas fa-times"></i></button>
+        <span class="text-xs font-medium text-zinc-500 uppercase mono">Меню</span>
+        <button id="closeMenuBtn" type="button" class="w-9 h-9 border border-white/20 flex items-center justify-center text-white" aria-label="Закрыть меню">✕</button>
     </div>
-    <nav class="flex-1 space-y-1">
-        <a href="../index.html" class="mobile-link"><i class="fas fa-home w-5 opacity-60"></i> Главная</a>
-        <a href="../features.html" class="mobile-link"><i class="fas fa-desktop w-5 opacity-60"></i> Возможности</a>
-        <a href="../news.html" class="mobile-link"><i class="fas fa-newspaper w-5 opacity-60"></i> Новости</a>
-        <a href="../prices.html" class="mobile-link"><i class="fas fa-tags w-5 opacity-60"></i> Цены</a>
-        <div class="pt-3">
-            <div class="px-4 text-xs font-medium text-zinc-500 uppercase mb-2">Справка</div>
-            <a href="api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
-            <a href="commands.html" class="mobile-link mobile-sub">Команды</a>
-            <a href="plugins.html" class="mobile-link mobile-sub">Плагины</a>
-            <a href="voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
-            <a href="mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
-            <a href="install.html" class="mobile-link mobile-sub">Установка</a>
-            <a href="license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
+    <nav class="flex-1">
+        <a href="../index.html" class="mobile-link">Главная</a>
+        <a href="../features.html" class="mobile-link">Возможности</a>
+        <a href="../news.html" class="mobile-link">Новости</a>
+        <a href="../prices.html" class="mobile-link">Цены</a>
+        <div class="pt-4">
+            <div class="px-2 text-[10px] font-medium text-zinc-500 uppercase mb-2 mono">Справка</div>
+            <a href="../help/api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
+            <a href="../help/commands.html" class="mobile-link mobile-sub">Команды</a>
+            <a href="../help/plugins.html" class="mobile-link mobile-sub">Плагины</a>
+            <a href="../help/voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
+            <a href="../help/mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
+            <a href="../help/install.html" class="mobile-link mobile-sub">Установка</a>
+            <a href="../help/license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
         </div>
     </nav>
+    <div class="pt-6 border-t border-white/10">
+        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm"><span>Получить доступ</span></a>
+    </div>
 </div>
 
 <main class="page-content">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
-        <div class="prose">
-            <p class="text-accent text-xs font-medium uppercase tracking-wider mb-2">Справка</p>
+    <section class="page-hero" style="padding-bottom: 2rem;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <p class="section-kicker">Справка</p>
             <h1>Установка</h1>
-            <p class="doc-meta">Установка Nexis AI на Windows и первый запуск.</p>
+        </div>
+    </section>
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="help-layout">
+        <aside class="help-sidebar">
+            <div class="help-page-title">Установка</div>
+            <nav class="help-toc" role="tablist" aria-label="Разделы">
+                <button type="button" class="help-toc-item active" data-panel="requirements" role="tab" aria-selected="true">Требования</button>
+                <button type="button" class="help-toc-item" data-panel="steps" role="tab" aria-selected="false">Установка</button>
+                <button type="button" class="help-toc-item" data-panel="first-run" role="tab" aria-selected="false">Первый запуск</button>
+                <button type="button" class="help-toc-item" data-panel="update" role="tab" aria-selected="false">Обновление</button>
+                <button type="button" class="help-toc-item" data-panel="uninstall" role="tab" aria-selected="false">Удаление</button>
+                <button type="button" class="help-toc-item" data-panel="data" role="tab" aria-selected="false">Данные на диске</button>
+                <button type="button" class="help-toc-item" data-panel="troubleshoot" role="tab" aria-selected="false">Проблемы</button>
+            </nav>
+        </aside>
+        <div class="help-panels">
+            <div class="help-panel active" data-panel="requirements" role="tabpanel">
+                <div class="prose">
 
-            <h2>Требования</h2>
-            <ul>
-                <li>Windows 10/11 (x64).</li>
-                <li>Микрофон (для голосового режима).</li>
-                <li>Интернет для авторизации, облачных ИИ и обновлений ключей.</li>
-                <li>Для локального ИИ — установленный Ollama (опционально).</li>
-            </ul>
+                    <h1>Системные требования</h1>
+                    <p class="doc-meta">Минимум — чтобы запустить и пользоваться; рекомендуемо — чтобы голос и ИИ работали без раздражающих пауз.</p>
 
-            <h2>Шаги</h2>
-            <ol>
-                <li>Откройте бота <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener">@norules_nexisaibot</a> и оформите доступ (месяц / год / навсегда).</li>
-                <li>Получите лицензионный ключ и ссылку на загрузку.</li>
-                <li>Скачайте установщик или архив, запустите установку.</li>
-                <li>При первом запуске введите ключ, привяжите устройство.</li>
-                <li>Настройте API-ключи провайдера ИИ (или Ollama), микрофон и TTS.</li>
-            </ol>
+                    <h2>Минимальные</h2>
+                    <ul>
+                        <li><strong>ОС:</strong> Windows 10 (64-bit), версия 1903 или новее, либо Windows 11 (64-bit).</li>
+                        <li><strong>Процессор:</strong> 2 ядра, от ~2.0 ГГц (типичный Intel Core i3 / Ryzen 3 или аналог).</li>
+                        <li><strong>Память:</strong> 8 ГБ RAM.</li>
+                        <li><strong>Диск:</strong> 5 ГБ свободно (установщик + обновления + базовые данные).</li>
+                        <li><strong>Сеть:</strong> интернет для входа, лицензии и облачного ИИ.</li>
+                        <li><strong>Микрофон:</strong> любой рабочий (встроенный или USB), только если нужен голос.</li>
+                    </ul>
+                    <p>На минимуме комфортны чат с облачной моделью и базовые команды. Тяжёлое локальное распознавание речи и большие локальные модели могут тормозить.</p>
 
-            <h2>Зависимости</h2>
-            <p>Собранный <code>.exe</code> уже содержит основные компоненты. В режиме разработки зависимости ставятся из <code>requirements.txt</code> (есть отдельные наборы core / voice). Скрипт <code>install_deps.bat</code> упрощает установку.</p>
+                    <h2>Рекомендуемые</h2>
+                    <ul>
+                        <li><strong>ОС:</strong> Windows 11 (64-bit), актуальные обновления.</li>
+                        <li><strong>Процессор:</strong> 4+ ядра (Intel Core i5 / Ryzen 5 или новее).</li>
+                        <li><strong>Память:</strong> 16 ГБ RAM.</li>
+                        <li><strong>Диск:</strong> 15+ ГБ свободно на SSD (программа, кэш, голос, запас под модели).</li>
+                        <li><strong>Видео:</strong> любая стабильная графика с актуальным драйвером; для локальных нейросетей желательна дискретная NVIDIA с 6+ ГБ видеопамяти.</li>
+                        <li><strong>Микрофон:</strong> гарнитура или внешний микрофон — заметно лучше встроенного в шумной комнате.</li>
+                        <li><strong>Сеть:</strong> стабильный канал от ~10 Мбит/с для облачных моделей без долгих обрывов.</li>
+                    </ul>
 
-            <h2>Если что-то пошло не так</h2>
-            <ul>
-                <li>Смотрите <code>startup_boot.log</code> и <code>app_logs/</code> рядом с программой.</li>
-                <li>Проверьте антивирус (ложные срабатывания на автоматизацию).</li>
-                <li>Убедитесь, что ключ активен и устройство не превысило лимит привязок.</li>
-                <li>Напишите в поддержку: <a href="https://t.me/excmd" target="_blank" rel="noopener">@excmd</a> или через бота.</li>
-            </ul>
+                    <h2>Что выбрать под сценарий</h2>
+                    <ul>
+                        <li><strong>Только чат + облачный ключ API</strong> — достаточно минимальных требований.</li>
+                        <li><strong>Голос каждый день</strong> — ориентируйтесь на рекомендуемые, особенно RAM и SSD.</li>
+                        <li><strong>Локальные модели (Ollama и т.п.)</strong> — 16+ ГБ RAM, лучше дискретная видеокарта; на 8 ГБ будет тесно.</li>
+                    </ul>
+
+                    <div class="help-note">Виртуальные машины и удалённые рабочие столы официально не являются целевой средой: микрофон, привязка устройства и производительность могут работать иначе, чем на обычном ПК.</div>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="steps" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Установка</h1>
+                    <p class="doc-meta">От скачивания до ярлыка в «Пуске».</p>
+                    <ol class="help-steps">
+                        <li>Скачайте установщик только из официального источника (сайт или канал, куда вам выдали доступ).</li>
+                        <li>Закройте старую версию Nexis, если она запущена.</li>
+                        <li>Запустите установщик. Подтвердите запрос контроля учётных записей Windows.</li>
+                        <li>Выберите папку или оставьте путь по умолчанию.</li>
+                        <li>Дождитесь окончания копирования файлов.</li>
+                        <li>При желании оставьте галочку ярлыка на рабочем столе.</li>
+                    </ol>
+                    <p>Антивирус иногда пугает новым установщиком. Если файл с официального канала — добавьте исключение, а не скачивайте «удобную» копию с форума.</p>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="first-run" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Первый запуск</h1>
+                    <p class="doc-meta">Порядок, в котором обычно всё «оживает».</p>
+                    <ol class="help-steps">
+                        <li>Запустите Nexis из «Пуска» или ярлыка.</li>
+                        <li>Войдите: email и пароль из регистрации в боте. На новом ПК введите ключ активации.</li>
+                        <li>Добавьте API-ключ ИИ или настройте локальную модель — иначе не будет умных ответов.</li>
+                        <li>Разрешите микрофон, если планируете голос.</li>
+                        <li>При желании включите плагины и посмотрите главный экран.</li>
+                    </ol>
+                    <p>Если вход успешен, но чат молчит — почти всегда дело в ключе провайдера, а не в лицензии. См. справку «API-ключи».</p>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="update" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Обновление</h1>
+                    <p class="doc-meta">Как поставить новую версию, не потеряв настройки.</p>
+                    <p>Скачайте новый установщик и запустите его поверх текущей установки. Пользовательские данные (настройки, чаты, данные плагинов) при нормальном обновлении сохраняются.</p>
+                    <ul>
+                        <li>не удаляйте папку программы вручную «для чистоты» перед обновлением — так проще потерять конфиги;</li>
+                        <li>после обновления один раз проверьте вход, ключ ИИ и важные команды;</li>
+                        <li>если что-то сбросилось — посмотрите, не установили ли вы в другую папку вторую копию.</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="uninstall" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Удаление</h1>
+                    <p class="doc-meta">Через параметры Windows.</p>
+                    <ol class="help-steps">
+                        <li>Закройте Nexis.</li>
+                        <li>Параметры → Приложения → найдите Nexis AI → Удалить.</li>
+                        <li>При необходимости удалите оставшиеся ярлыки.</li>
+                    </ol>
+                    <p>Если нужны переписки или свои команды на будущее — скопируйте их заранее. Полное удаление не обязано хранить архив ваших данных.</p>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="data" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Где лежат данные</h1>
+                    <p class="doc-meta">Рядом с программой и в её папках.</p>
+                    <p>В каталоге установки обычно находятся конфигурация, логи, данные плагинов и пользовательские файлы. Точные имена папок видны рядом с исполняемым файлом.</p>
+                    <p>Не публикуйте логи и архивы настроек целиком: в них бывают пути, имена устройств и служебные сведения.</p>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="troubleshoot" role="tabpanel">
+                <div class="prose">
+
+                    <h1>Проблемы при установке и запуске</h1>
+                    <h2>Установщик не открывается</h2>
+                    <p>Скачайте файл заново. Проверьте, что антивирус не поместил его в карантин.</p>
+                    <h2>Программа сразу закрывается</h2>
+                    <p>Откройте папку установки и найдите свежий лог запуска. При обращении в поддержку приложите его (без файлов с ключами и паролями).</p>
+                    <h2>«Уже запущено»</h2>
+                    <p>Закройте Nexis из трея или диспетчера задач и откройте снова.</p>
+                    <h2>Не входит / нет ответов ИИ</h2>
+                    <p>См. разделы «Лицензия и вход» и «API-ключи» — это разные контуры.</p>
+
+                </div>
+            </div>
         </div>
     </div>
+        </div>
+    </section>
 </main>
 
 <footer>
     <div class="footer-main">
         <div class="footer-grid">
             <div>
-                <div class="footer-brand flex items-center gap-2.5">
-                    <img src="../icon.png" alt="" class="w-7 h-7 object-contain">
-                    <span class="font-semibold text-sm text-white">Nexis.AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-2 h-2 bg-white"></span>
+                    <span class="font-semibold text-sm text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
                 </div>
-                <p class="footer-copy">© 2026 Nexis AI.<br>Все права защищены.</p>
+                <p class="footer-copy">© <span id="year">2026</span> Nexis AI.<br>Все права защищены.</p>
             </div>
             <div class="footer-col">
                 <div class="footer-col-title">Продукт</div>
@@ -123,22 +256,22 @@
                 <a href="../prices.html">Цены</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Правовая информация</div>
-                <a href="../legal/offer.html">Публичная оферта</a>
-                <a href="../legal/terms.html">Пользовательское соглашение</a>
-                <a href="../legal/privacy.html">Политика конфиденциальности</a>
-                <a href="../legal/contacts.html">Реквизиты и контакты</a>
+                <div class="footer-col-title">Правовая</div>
+                <a href="../legal/offer.html">Оферта</a>
+                <a href="../legal/terms.html">Соглашение</a>
+                <a href="../legal/privacy.html">Конфиденциальность</a>
+                <a href="../legal/contacts.html">Контакты</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Ссылки на ресурсы</div>
-                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord</a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка</a>
+                <div class="footer-col-title">Ресурсы</div>
+                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord ↗</a>
+                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram ↗</a>
+                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка ↗</a>
             </div>
         </div>
     </div>
 </footer>
 
-<script src="../common.js"></script>
+<script src="../js/common.js"></script>
 </body>
 </html>

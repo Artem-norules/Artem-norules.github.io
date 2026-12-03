@@ -1,35 +1,83 @@
 <!DOCTYPE html>
-<html lang="ru" class="scroll-smooth">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexis AI — Голосовой ассистент нового поколения</title>
-    <meta name="description" content="Nexis AI — голосовой ассистент для Windows: речь, чат, сценарии команд, плагины и управление ПК с телефона.">
-    <meta name="theme-color" content="#09090b">
-    <link rel="icon" href="icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Nexis AI — голосовой ассистент и помощник для Windows | Нексис</title>
+    <meta name="description" content="Nexis AI (Нексис) — голосовой ассистент и помощник для Windows: речь, чат, сценарии команд, плагины и управление ПК с телефона. Умный помощник на русском.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexis-ai.ru/">
+    <meta name="author" content="Nexis AI">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="icon.png">
+
+    <!-- OG / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nexis AI">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Nexis AI — голосовой ассистент и помощник для Windows">
+    <meta property="og:description" content="Голос, чат, сценарии команд, плагины и управление ПК с телефона. Умный помощник на русском.">
+    <meta property="og:url" content="https://nexis-ai.ru/">
+    <meta property="og:image" content="https://nexis-ai.ru/sources/media/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nexis AI — голосовой ассистент для Windows">
+    <meta name="twitter:description" content="Голос, чат, сценарии, плагины и удалённое управление ПК.">
+    <meta name="twitter:image" content="https://nexis-ai.ru/sources/media/og-cover.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        .screen-label { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: #6366f1; font-weight: 600; }
-    </style>
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Nexis AI",
+        "alternateName": "Нексис",
+        "operatingSystem": "Windows 10, Windows 11",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "Голосовой ассистент и помощник для Windows: речь, чат, сценарии команд, плагины и управление ПК с телефона.",
+        "url": "https://nexis-ai.ru/",
+        "inLanguage": "ru-RU",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            { "@type": "Question", "name": "На каких системах работает Nexis AI?", "acceptedAnswer": { "@type": "Answer", "text": "Сейчас поддерживается Windows. Это десктопное приложение, а не веб-сервис." } },
+            { "@type": "Question", "name": "Как оформить доступ?", "acceptedAnswer": { "@type": "Answer", "text": "Через Telegram-бота @norules_nexisaibot — выберите тариф и следуйте инструкциям." } },
+            { "@type": "Question", "name": "Что умеет ассистент?", "acceptedAnswer": { "@type": "Answer", "text": "Голосовой диалог, текстовый чат с инструментами, визуальные сценарии команд, плагины и управление компьютером с телефона." } },
+            { "@type": "Question", "name": "Чем отличаются тарифы?", "acceptedAnswer": { "@type": "Answer", "text": "Функционал одинаковый. Отличается только срок: 1 месяц, 3 месяца, 1 год или навсегда." } },
+            { "@type": "Question", "name": "Нужен ли всегда интернет?", "acceptedAnswer": { "@type": "Answer", "text": "Для ответов нейросети обычно нужен доступ к провайдеру. Часть функций распознавания речи может работать локально." } }
+        ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="css/main.css">
 </head>
-<body class="bg-base">
+<body class="no-js">
 
 <header id="header" class="py-4">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="index.html" class="flex items-center gap-2.5">
-            <img src="icon.png" alt="Nexis AI" class="w-8 h-8 object-contain">
-            <span class="font-semibold text-[15px] tracking-tight text-white">Nexis<span class="text-accent">.</span>AI</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white"></span>
+            <span class="font-semibold text-[15px] tracking-tight text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden lg:flex items-center gap-8">
             <a href="index.html" class="nav-tab active">Главная</a>
             <a href="features.html" class="nav-tab">Возможности</a>
             <a href="news.html" class="nav-tab">Новости</a>
             <a href="prices.html" class="nav-tab">Цены</a>
             <div class="dropdown">
-                <button class="nav-tab flex items-center gap-1.5">Справка <i class="fas fa-chevron-down text-[10px] opacity-60"></i></button>
+                <button type="button" class="nav-tab flex items-center gap-1.5">Справка <span class="text-[9px] opacity-60">▼</span></button>
                 <div class="dropdown-menu">
                     <a href="help/api-keys.html" class="dropdown-item">API-ключи</a>
                     <a href="help/commands.html" class="dropdown-item">Команды</a>
@@ -42,24 +90,24 @@
             </div>
         </nav>
         <div class="flex items-center gap-3">
-            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-4 py-2 text-sm">Получить доступ</a>
-            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400" aria-label="Меню"><i class="fas fa-bars"></i></button>
+            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"><span>Получить доступ</span></a>
+            <button id="navToggle" type="button" class="lg:hidden w-10 h-10 border border-white/20 flex items-center justify-center text-white" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span class="text-lg">≡</span></button>
         </div>
     </div>
 </header>
 
-<div id="mobileMenu">
+<div id="mobileMenu" aria-hidden="true">
     <div class="flex justify-between items-center mb-8">
-        <span class="text-sm font-medium text-zinc-400 uppercase">Меню</span>
-        <button id="closeMenuBtn" class="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400"><i class="fas fa-times"></i></button>
+        <span class="text-xs font-medium text-zinc-500 uppercase mono">Меню</span>
+        <button id="closeMenuBtn" type="button" class="w-9 h-9 border border-white/20 flex items-center justify-center text-white" aria-label="Закрыть меню">✕</button>
     </div>
-    <nav class="flex-1 space-y-1">
-        <a href="index.html" class="mobile-link"><i class="fas fa-home w-5 opacity-60"></i> Главная</a>
-        <a href="features.html" class="mobile-link"><i class="fas fa-desktop w-5 opacity-60"></i> Возможности</a>
-        <a href="news.html" class="mobile-link"><i class="fas fa-newspaper w-5 opacity-60"></i> Новости</a>
-        <a href="prices.html" class="mobile-link"><i class="fas fa-tags w-5 opacity-60"></i> Цены</a>
-        <div class="pt-3">
-            <div class="px-4 text-xs font-medium text-zinc-500 uppercase mb-2">Справка</div>
+    <nav class="flex-1">
+        <a href="index.html" class="mobile-link">Главная</a>
+        <a href="features.html" class="mobile-link">Возможности</a>
+        <a href="news.html" class="mobile-link">Новости</a>
+        <a href="prices.html" class="mobile-link">Цены</a>
+        <div class="pt-4">
+            <div class="px-2 text-[10px] font-medium text-zinc-500 uppercase mb-2 mono">Справка</div>
             <a href="help/api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
             <a href="help/commands.html" class="mobile-link mobile-sub">Команды</a>
             <a href="help/plugins.html" class="mobile-link mobile-sub">Плагины</a>
@@ -69,8 +117,8 @@
             <a href="help/license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
         </div>
     </nav>
-    <div class="pt-6 border-t border-white/5">
-        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm">Получить доступ</a>
+    <div class="pt-6 border-t border-white/10">
+        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm"><span>Получить доступ</span></a>
     </div>
 </div>
 
@@ -80,240 +128,319 @@
         <div class="hero-grid">
             <div class="hero-copy">
                 <h1 class="hero-title">
-                    Голосовой ассистент,<br>который действительно помогает
+                    Голосовой ассистент,<br>который <em>действительно</em> помогает
                 </h1>
                 <p class="hero-lead">
-                    Десктопный ассистент для Windows: говорите голосом, пишите в чате, собирайте сценарии команд и расширяйте возможности плагинами. При необходимости управляйте компьютером с телефона.
+                    Говорите голосом, пишите в чате, собирайте сценарии команд и расширяйте возможности плагинами. При необходимости управляйте компьютером с телефона.
                 </p>
                 <div class="hero-actions">
-                    <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="btn-primary px-6 py-3 text-sm">
-                        Начать работу <i class="fas fa-arrow-right text-xs"></i>
+                    <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="btn-primary px-6 py-3.5 text-sm">
+                        <span>Начать работу →</span>
                     </a>
-                    <a href="#screenshots" class="btn-secondary px-6 py-3 text-sm">Посмотреть интерфейс</a>
+                    <a href="#screenshots" class="btn-secondary px-6 py-3.5 text-sm">Посмотреть интерфейс</a>
                 </div>
             </div>
+
             <div class="hero-visual">
-                <div class="hero-video-frame">
+                <div class="hero-video-frame" id="heroFrame">
                     <video
                         src="sources/media/hero-video.mp4"
-                        autoplay muted loop playsinline
-                        preload="metadata"
+                        muted loop playsinline
+                        preload="none"
                         poster="sources/media/hero-left.png"
-                        width="1280" height="720"></video>
+                        width="1280" height="720"
+                        aria-hidden="true"
+                        data-lazy-video></video>
+                    <div class="media-fallback">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-medium text-zinc-300 mono">NEXIS · DESKTOP</span>
+                            <span class="text-xs text-zinc-500 mono">hero-video.mp4</span>
+                        </div>
+                        <div class="my-auto py-6">
+                            <div class="text-white font-semibold text-lg mb-1">Демо-видео интерфейса</div>
+                            <div class="text-zinc-500 text-xs max-w-md">Положите файл <code class="text-zinc-300">hero-video.mp4</code> в папку <code class="text-zinc-300">sources/media/</code> — здесь автоматически запустится видео.</div>
+                        </div>
+                        <div class="flex gap-3 text-[10px] text-zinc-600 mono">
+                            <span>1280×720</span><span>·</span><span>AUTOPLAY LOOP</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- HOW IT WORKS -->
-    <section id="how" class="py-20 border-t border-white/5">
+    <!-- MARQUEE -->
+    <div class="brand-marquee" id="brandMarquee" aria-hidden="true">
+        <div class="brand-marquee__track" id="brandMarqueeTrack"></div>
+    </div>
+
+    <!-- REVEAL -->
+    <section class="reveal-section" id="manifest">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-                <p class="text-accent text-xs font-medium uppercase tracking-wider mb-3">Как это работает</p>
-                <h2 class="text-2xl sm:text-3xl font-semibold text-white mb-3">Начать просто</h2>
-                <p class="text-zinc-400 text-sm">Оформите доступ, установите приложение на Windows и настройте ассистента под себя.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                <div class="card p-6 reveal">
-                    <div class="w-9 h-9 rounded-lg bg-accent-muted flex items-center justify-center text-accent text-sm font-semibold mb-4">01</div>
-                    <h3 class="font-medium text-white mb-2">Доступ</h3>
-                    <p class="text-zinc-400 text-sm leading-relaxed">Выберите тариф в Telegram-боте <a href="https://t.me/norules_nexisaibot" class="text-accent hover:underline" target="_blank" rel="noopener">@norules_nexisaibot</a> и получите доступ к приложению.</p>
+            <p class="section-kicker mb-6">Архитектура диалога</p>
+            <p class="reveal-text" id="revealText">
+                Nexis объединяет голосовой диалог, визуальные сценарии команд и подключаемые плагины в одном десктопном окне для Windows.
+            </p>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="py-28 section-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="mb-16 reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                <div>
+                    <p class="section-kicker mb-4">Как это работает</p>
+                    <h2 class="section-title">Начать просто</h2>
                 </div>
-                <div class="card p-6 reveal">
-                    <div class="w-9 h-9 rounded-lg bg-accent-muted flex items-center justify-center text-accent text-sm font-semibold mb-4">02</div>
-                    <h3 class="font-medium text-white mb-2">Установка и настройка</h3>
+                <p class="text-zinc-400 text-sm max-w-sm leading-relaxed">Оформите доступ, установите приложение на Windows и настройте ассистента под себя.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/10">
+                <div class="bg-black p-8 reveal">
+                    <div class="flex items-baseline justify-between mb-8">
+                        <span class="mono text-xs text-zinc-500">01</span>
+                        <span class="text-zinc-600 text-xs">↗</span>
+                    </div>
+                    <h3 class="font-semibold text-white text-xl mb-3">Доступ</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">Выберите тариф в Telegram-боте <a href="https://t.me/norules_nexisaibot" class="text-white underline underline-offset-4" target="_blank" rel="noopener">@norules_nexisaibot</a> и получите доступ к приложению.</p>
+                </div>
+                <div class="bg-black p-8 reveal">
+                    <div class="flex items-baseline justify-between mb-8">
+                        <span class="mono text-xs text-zinc-500">02</span>
+                        <span class="text-zinc-600 text-xs">↗</span>
+                    </div>
+                    <h3 class="font-semibold text-white text-xl mb-3">Установка и настройка</h3>
                     <p class="text-zinc-400 text-sm leading-relaxed">Установите Nexis AI на Windows. Подключите нейросеть, настройте голос, распознавание речи и нужные плагины.</p>
                 </div>
-                <div class="card p-6 reveal">
-                    <div class="w-9 h-9 rounded-lg bg-accent-muted flex items-center justify-center text-accent text-sm font-semibold mb-4">03</div>
-                    <h3 class="font-medium text-white mb-2">Работа</h3>
+                <div class="bg-black p-8 reveal">
+                    <div class="flex items-baseline justify-between mb-8">
+                        <span class="mono text-xs text-zinc-500">03</span>
+                        <span class="text-zinc-600 text-xs">↗</span>
+                    </div>
+                    <h3 class="font-semibold text-white text-xl mb-3">Работа</h3>
                     <p class="text-zinc-400 text-sm leading-relaxed">Говорите, пишите в чат, запускайте сценарии и управляйте компьютером — в том числе с телефона.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SCREENSHOTS (detailed like original) -->
-    <section id="screenshots" class="py-20 border-t border-white/5">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                <p class="text-accent text-xs font-medium uppercase tracking-wider mb-3">Интерфейс</p>
-                <h2 class="text-2xl sm:text-3xl font-semibold text-white mb-3">Интерфейс без лишнего</h2>
-                <p class="text-zinc-400 text-sm">Основные действия и настройки собраны в понятных разделах. Вот как выглядит приложение.</p>
-            </div>
+    <!-- RAIL -->
+    <section class="rail-section" id="railSection">
+        <div class="rail-track" id="railTrack"></div>
+        <div class="rail-progress"><div class="rail-progress__bar" id="railProgressBar"></div></div>
+    </section>
 
-            <div class="space-y-20">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center reveal">
-                    <div class="card overflow-hidden">
-                        <img src="sources/media/1.png" alt="Главная страница" class="w-full h-auto" loading="lazy">
-                    </div>
-                    <div class="space-y-3">
-                        <div class="screen-label">01 · Главная страница</div>
-                        <h3 class="text-xl font-semibold text-white">Главный экран ассистента</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Стартовая панель приложения: микрофон, переход в чат и разделы настроек. Статус сети и ИИ — в шапке окна.</p>
-                        <ul class="space-y-2 text-sm text-zinc-400">
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Включение микрофона и голосового режима</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Быстрый переход в чат</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Навигация по разделам приложения</li>
-                        </ul>
+    <!-- SCREENSHOTS -->
+    <section id="screenshots" class="py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="sticky-showcase-grid">
+                <div class="sticky-showcase-aside">
+                    <p class="section-kicker mb-4">Интерфейс</p>
+                    <h2 class="section-title mb-5">Интерфейс без лишнего</h2>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-8 max-w-sm">
+                        Основные действия и настройки собраны в понятных разделах. Нажмите на любой экран, чтобы открыть его в полном размере.
+                    </p>
+                    <div class="space-y-3 text-xs text-zinc-500 mono">
+                        <div class="flex justify-between border-b border-white/10 pb-2"><span>01</span><span class="text-zinc-300">Главный экран</span></div>
+                        <div class="flex justify-between border-b border-white/10 pb-2"><span>02</span><span class="text-zinc-300">Редактор команд</span></div>
+                        <div class="flex justify-between border-b border-white/10 pb-2"><span>03</span><span class="text-zinc-300">Чат и плагины</span></div>
+                        <div class="flex justify-between border-b border-white/10 pb-2"><span>04</span><span class="text-zinc-300">Мобильный доступ</span></div>
                     </div>
                 </div>
 
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center reveal">
-                    <div class="lg:order-2 card overflow-hidden">
-                        <img src="sources/media/2.png" alt="Сценарии команд" class="w-full h-auto" loading="lazy">
-                    </div>
-                    <div class="lg:order-1 space-y-3">
-                        <div class="screen-label">02 · Сценарии команд</div>
-                        <h3 class="text-xl font-semibold text-white">Визуальный редактор команд</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Собирайте цепочки действий на холсте: фразы-триггеры, условия, циклы и связи между блоками. Запускайте сценарии голосом или вручную.</p>
-                        <ul class="space-y-2 text-sm text-zinc-400">
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Блоки и связи без кода</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Фразовые триггеры и горячие клавиши</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Импорт и экспорт сценариев</li>
-                        </ul>
-                    </div>
-                </div>
+                <div class="sticky-showcase-cards">
+                    <article class="card">
+                        <div class="shot-box" data-shot="sources/media/1.png">
+                            <img src="sources/media/1.png" alt="Главный экран ассистента" loading="lazy" data-shot-img>
+                            <div class="media-fallback">
+                                <span class="screen-label">01 · Главная</span>
+                                <span class="text-xs text-zinc-500 mono">1.png</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="screen-label mb-3">01 · Главная</div>
+                            <h3 class="text-xl font-semibold text-white mb-3">Главный экран ассистента</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">Стартовая панель приложения: микрофон, переход в чат и разделы настроек. Статус сети и ИИ — в шапке окна.</p>
+                        </div>
+                    </article>
 
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center reveal">
-                    <div class="card overflow-hidden">
-                        <img src="sources/media/3.png" alt="Чат и плагины" class="w-full h-auto" loading="lazy">
-                    </div>
-                    <div class="space-y-3">
-                        <div class="screen-label">03 · Чат и плагины</div>
-                        <h3 class="text-xl font-semibold text-white">Диалог и расширения</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Полноценный чат с историей, поддержкой контекста и возможностью подключать плагины для расширения функций ассистента.</p>
-                        <ul class="space-y-2 text-sm text-zinc-400">
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> История диалогов</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Подключаемые плагины</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Гибкая настройка поведения</li>
-                        </ul>
-                    </div>
-                </div>
+                    <article class="card">
+                        <div class="shot-box" data-shot="sources/media/2.png">
+                            <img src="sources/media/2.png" alt="Визуальный редактор команд" loading="lazy" data-shot-img>
+                            <div class="media-fallback">
+                                <span class="screen-label">02 · Команды</span>
+                                <span class="text-xs text-zinc-500 mono">2.png</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="screen-label mb-3">02 · Команды</div>
+                            <h3 class="text-xl font-semibold text-white mb-3">Визуальный редактор команд</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">Собирайте цепочки действий на холсте: фразы-триггеры, условия, циклы и связи между блоками.</p>
+                        </div>
+                    </article>
 
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center reveal">
-                    <div class="lg:order-2 card overflow-hidden">
-                        <img src="sources/media/4.png" alt="Мобильное управление" class="w-full h-auto" loading="lazy">
-                    </div>
-                    <div class="lg:order-1 space-y-3">
-                        <div class="screen-label">04 · Мобильное управление</div>
-                        <h3 class="text-xl font-semibold text-white">Управление с телефона</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Подключайтесь к ассистенту с мобильного устройства и управляйте компьютером удалённо: голос, команды, сценарии.</p>
-                        <ul class="space-y-2 text-sm text-zinc-400">
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Удалённый доступ</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Голосовые команды с телефона</li>
-                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span> Синхронизация состояния</li>
-                        </ul>
-                    </div>
+                    <article class="card">
+                        <div class="shot-box" data-shot="sources/media/3.png">
+                            <img src="sources/media/3.png" alt="Чат и плагины" loading="lazy" data-shot-img>
+                            <div class="media-fallback">
+                                <span class="screen-label">03 · Чат</span>
+                                <span class="text-xs text-zinc-500 mono">3.png</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="screen-label mb-3">03 · Чат</div>
+                            <h3 class="text-xl font-semibold text-white mb-3">Диалог и расширения</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">Полноценный чат с историей, поддержкой контекста и возможностью подключать плагины.</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="shot-box" data-shot="sources/media/4.png">
+                            <img src="sources/media/4.png" alt="Мобильное управление" loading="lazy" data-shot-img>
+                            <div class="media-fallback">
+                                <span class="screen-label">04 · Мобайл</span>
+                                <span class="text-xs text-zinc-500 mono">4.png</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="screen-label mb-3">04 · Мобайл</div>
+                            <h3 class="text-xl font-semibold text-white mb-3">Управление с телефона</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">Подключайтесь к ассистенту с мобильного устройства и управляйте компьютером удалённо.</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- FEATURES -->
-    <section id="features" class="py-20 border-t border-white/5">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-                <p class="text-accent text-xs font-medium uppercase tracking-wider mb-3">Функции</p>
-                <h2 class="text-2xl sm:text-3xl font-semibold text-white mb-3">Всё необходимое в одном месте</h2>
-                <p class="text-zinc-400 text-sm">Голос, чат, сценарии, плагины и удалённое управление.</p>
+    <section id="features" class="py-28 section-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="mb-16 reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                <div>
+                    <p class="section-kicker mb-4">Функции</p>
+                    <h2 class="section-title">Всё необходимое<br>в одном месте</h2>
+                </div>
+                <p class="text-zinc-400 text-sm max-w-sm leading-relaxed">Голос, чат, сценарии, плагины и удалённое управление. Нажмите на блок — откроется соответствующая статья справки.</p>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                <div class="card p-6 reveal">
-                    <div class="w-10 h-10 rounded-lg bg-accent-muted flex items-center justify-center text-accent mb-4"><i class="fas fa-microphone"></i></div>
-                    <h3 class="font-medium text-white mb-2">Голосовое управление</h3>
-                    <p class="text-zinc-400 text-sm">Распознавание речи, синтез голоса и непрерывный диалог без лишних кликов.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <div class="w-10 h-10 rounded-lg bg-accent-muted flex items-center justify-center text-accent mb-4"><i class="fas fa-comments"></i></div>
-                    <h3 class="font-medium text-white mb-2">Чат с контекстом</h3>
-                    <p class="text-zinc-400 text-sm">Полноценный текстовый чат с историей и поддержкой длинных диалогов.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <div class="w-10 h-10 rounded-lg bg-accent-muted flex items-center justify-center text-accent mb-4"><i class="fas fa-project-diagram"></i></div>
-                    <h3 class="font-medium text-white mb-2">Сценарии команд</h3>
-                    <p class="text-zinc-400 text-sm">Визуальный редактор для создания цепочек действий и автоматизаций.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <div class="w-10 h-10 rounded-lg bg-accent-muted flex items-center justify-center text-accent mb-4"><i class="fas fa-puzzle-piece"></i></div>
-                    <h3 class="font-medium text-white mb-2">Плагины</h3>
-                    <p class="text-zinc-400 text-sm">Расширяйте возможности ассистента сторонними модулями и своими скриптами.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <div class="w-10 h-10 rounded-lg bg-accent-muted flex items-center justify-center text-accent mb-4"><i class="fas fa-mobile-alt"></i></div>
-                    <h3 class="font-medium text-white mb-2">Мобильный доступ</h3>
-                    <p class="text-zinc-400 text-sm">Управляйте компьютером с телефона через защищённое соединение.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <div class="w-10 h-10 rounded-lg bg-accent-muted flex items-center justify-center text-accent mb-4"><i class="fas fa-key"></i></div>
-                    <h3 class="font-medium text-white mb-2">API и ключи</h3>
-                    <p class="text-zinc-400 text-sm">Подключайте собственные модели и сервисы через API-ключи.</p>
-                </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/10">
+
+                <a href="help/voice.html" class="feature-card feature-card--wide md:col-span-2 lg:col-span-2">
+                    <div class="feature-card__top">
+                        <span class="feature-card__num">[ 01 ] · CORE</span>
+                    </div>
+                    <div class="feature-card__body">
+                        <h3 class="feature-card__title">Голосовое управление</h3>
+                        <p class="feature-card__desc">Распознавание речи, синтез голоса и непрерывный диалог без лишних кликов. Прерывание, turn-taking, barge-in.</p>
+                    </div>
+                </a>
+
+                <a href="help/commands.html" class="feature-card">
+                    <div class="feature-card__top">
+                        <span class="feature-card__num">[ 02 ]</span>
+                    </div>
+                    <div class="feature-card__body">
+                        <h3 class="feature-card__title">Чат с контекстом</h3>
+                        <p class="feature-card__desc">Полноценный текстовый чат с историей и поддержкой длинных диалогов.</p>
+                    </div>
+                </a>
+
+                <a href="help/commands.html" class="feature-card">
+                    <div class="feature-card__top">
+                        <span class="feature-card__num">[ 03 ]</span>
+                    </div>
+                    <div class="feature-card__body">
+                        <h3 class="feature-card__title">Сценарии команд</h3>
+                        <p class="feature-card__desc">Визуальный редактор для создания цепочек действий и автоматизаций.</p>
+                    </div>
+                </a>
+
+                <a href="help/plugins.html" class="feature-card">
+                    <div class="feature-card__top">
+                        <span class="feature-card__num">[ 04 ]</span>
+                    </div>
+                    <div class="feature-card__body">
+                        <h3 class="feature-card__title">Плагины</h3>
+                        <p class="feature-card__desc">Расширяйте возможности ассистента сторонними модулями и своими скриптами.</p>
+                    </div>
+                </a>
+
+                <a href="help/mobile.html" class="feature-card">
+                    <div class="feature-card__top">
+                        <span class="feature-card__num">[ 05 ]</span>
+                    </div>
+                    <div class="feature-card__body">
+                        <h3 class="feature-card__title">Мобильный доступ</h3>
+                        <p class="feature-card__desc">Управляйте компьютером с телефона через защищённое соединение.</p>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
 
     <!-- PRICING TEASER -->
-    <section id="pricing" class="py-20 border-t border-white/5">
-        <div class="max-w-3xl mx-auto px-4 text-center reveal">
-            <p class="text-accent text-xs font-medium uppercase tracking-wider mb-3">Тарифы</p>
-            <h2 class="text-2xl sm:text-3xl font-semibold text-white mb-3">Прозрачные цены</h2>
-            <p class="text-zinc-400 text-sm mb-8">Один полный доступ на всех тарифах. Отличается только срок: месяц, 3 месяца, год или навсегда. Оформление — в Telegram-боте.</p>
-            <a href="prices.html" class="btn-primary px-8 py-3 text-sm">Смотреть тарифы</a>
+    <section id="pricing" class="py-28 section-line">
+        <div class="max-w-4xl mx-auto px-4 text-center reveal">
+            <p class="section-kicker mb-5 justify-center">Тарифы</p>
+            <h2 class="section-title mb-5">Прозрачные цены</h2>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-10 max-w-xl mx-auto">Один полный доступ на всех тарифах. Отличается только срок: месяц, 3 месяца, год или навсегда. Оформление — в Telegram-боте.</p>
+            <a href="prices.html" class="btn-primary px-8 py-4 text-sm"><span>Смотреть тарифы →</span></a>
         </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="py-20 border-t border-white/5">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-12 reveal">
-                <p class="text-accent text-xs font-medium uppercase tracking-wider mb-3">FAQ</p>
-                <h2 class="text-2xl sm:text-3xl font-semibold text-white">Частые вопросы</h2>
+    <section id="faq" class="py-28 section-line">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="mb-14 reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                <div>
+                    <p class="section-kicker mb-4">FAQ</p>
+                    <h2 class="section-title">Частые вопросы</h2>
+                </div>
+                <p class="text-zinc-400 text-sm max-w-xs">Не нашли ответ? Напишите в <a href="https://t.me/excmd" target="_blank" rel="noopener" class="text-white underline underline-offset-4">поддержку</a>.</p>
             </div>
-            <div class="space-y-3">
-                <div class="faq__item card overflow-hidden">
-                    <button type="button" class="faq__question w-full flex items-center justify-between p-5 text-left text-sm font-medium text-white hover:bg-white/[0.02] transition-colors">
+            <div class="space-y-px" id="faqList">
+                <div class="faq__item bg-black border-t border-white/10">
+                    <button type="button" class="faq__question w-full flex items-center justify-between p-6 text-left text-[15px] font-medium text-white transition-all duration-300">
                         <span>На каких системах работает Nexis AI?</span>
-                        <i class="fas fa-chevron-down text-xs text-zinc-500 transition-transform"></i>
+                        <span class="fa-plus text-zinc-500 text-lg">+</span>
                     </button>
-                    <div class="faq__answer"><div class="faq__answer-inner px-5 pb-5 text-sm text-zinc-400 leading-relaxed">
+                    <div class="faq__answer"><div class="faq__answer-inner px-6 pb-6 text-sm text-zinc-400 leading-relaxed">
                         Сейчас поддерживается Windows. Это десктопное приложение, а не веб-сервис.
                     </div></div>
                 </div>
-                <div class="faq__item card overflow-hidden">
-                    <button type="button" class="faq__question w-full flex items-center justify-between p-5 text-left text-sm font-medium text-white hover:bg-white/[0.02] transition-colors">
+                <div class="faq__item bg-black border-t border-white/10">
+                    <button type="button" class="faq__question w-full flex items-center justify-between p-6 text-left text-[15px] font-medium text-white transition-all duration-300">
                         <span>Как оформить доступ?</span>
-                        <i class="fas fa-chevron-down text-xs text-zinc-500 transition-transform"></i>
+                        <span class="fa-plus text-zinc-500 text-lg">+</span>
                     </button>
-                    <div class="faq__answer"><div class="faq__answer-inner px-5 pb-5 text-sm text-zinc-400 leading-relaxed">
-                        Через Telegram-бота <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="text-accent hover:underline">@norules_nexisaibot</a> — выберите тариф и следуйте инструкциям в боте.
+                    <div class="faq__answer"><div class="faq__answer-inner px-6 pb-6 text-sm text-zinc-400 leading-relaxed">
+                        Через Telegram-бота <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="text-white underline underline-offset-4">@norules_nexisaibot</a> — выберите тариф и следуйте инструкциям.
                     </div></div>
                 </div>
-                <div class="faq__item card overflow-hidden">
-                    <button type="button" class="faq__question w-full flex items-center justify-between p-5 text-left text-sm font-medium text-white hover:bg-white/[0.02] transition-colors">
+                <div class="faq__item bg-black border-t border-white/10">
+                    <button type="button" class="faq__question w-full flex items-center justify-between p-6 text-left text-[15px] font-medium text-white transition-all duration-300">
                         <span>Что умеет ассистент?</span>
-                        <i class="fas fa-chevron-down text-xs text-zinc-500 transition-transform"></i>
+                        <span class="fa-plus text-zinc-500 text-lg">+</span>
                     </button>
-                    <div class="faq__answer"><div class="faq__answer-inner px-5 pb-5 text-sm text-zinc-400 leading-relaxed">
+                    <div class="faq__answer"><div class="faq__answer-inner px-6 pb-6 text-sm text-zinc-400 leading-relaxed">
                         Голосовой диалог, текстовый чат с инструментами, визуальные сценарии команд, плагины и управление компьютером с телефона.
                     </div></div>
                 </div>
-                <div class="faq__item card overflow-hidden">
-                    <button type="button" class="faq__question w-full flex items-center justify-between p-5 text-left text-sm font-medium text-white hover:bg-white/[0.02] transition-colors">
+                <div class="faq__item bg-black border-t border-white/10">
+                    <button type="button" class="faq__question w-full flex items-center justify-between p-6 text-left text-[15px] font-medium text-white transition-all duration-300">
                         <span>Чем отличаются тарифы?</span>
-                        <i class="fas fa-chevron-down text-xs text-zinc-500 transition-transform"></i>
+                        <span class="fa-plus text-zinc-500 text-lg">+</span>
                     </button>
-                    <div class="faq__answer"><div class="faq__answer-inner px-5 pb-5 text-sm text-zinc-400 leading-relaxed">
-                        Функционал одинаковый на всех тарифах. Отличается только срок действия доступа: 1 месяц, 3 месяца, 1 год или навсегда.
+                    <div class="faq__answer"><div class="faq__answer-inner px-6 pb-6 text-sm text-zinc-400 leading-relaxed">
+                        Функционал одинаковый. Отличается только срок: 1 месяц, 3 месяца, 1 год или навсегда.
                     </div></div>
                 </div>
-                <div class="faq__item card overflow-hidden">
-                    <button type="button" class="faq__question w-full flex items-center justify-between p-5 text-left text-sm font-medium text-white hover:bg-white/[0.02] transition-colors">
+                <div class="faq__item bg-black border-y border-white/10">
+                    <button type="button" class="faq__question w-full flex items-center justify-between p-6 text-left text-[15px] font-medium text-white transition-all duration-300">
                         <span>Нужен ли всегда интернет?</span>
-                        <i class="fas fa-chevron-down text-xs text-zinc-500 transition-transform"></i>
+                        <span class="fa-plus text-zinc-500 text-lg">+</span>
                     </button>
-                    <div class="faq__answer"><div class="faq__answer-inner px-5 pb-5 text-sm text-zinc-400 leading-relaxed">
-                        Для ответов нейросети обычно нужен доступ к выбранному ИИ-провайдеру. Часть функций распознавания речи может работать локально, в зависимости от настроек.
+                    <div class="faq__answer"><div class="faq__answer-inner px-6 pb-6 text-sm text-zinc-400 leading-relaxed">
+                        Для ответов нейросети обычно нужен доступ к провайдеру. Часть функций распознавания речи может работать локально.
                     </div></div>
                 </div>
             </div>
@@ -321,16 +448,16 @@
     </section>
 </main>
 
-<!-- SINGLE FOOTER -->
+<!-- FOOTER -->
 <footer>
     <div class="footer-main">
         <div class="footer-grid">
             <div>
-                <div class="footer-brand flex items-center gap-2.5">
-                    <img src="icon.png" alt="" class="w-7 h-7 object-contain">
-                    <span class="font-semibold text-sm text-white">Nexis.AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-2 h-2 bg-white"></span>
+                    <span class="font-semibold text-sm text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
                 </div>
-                <p class="footer-copy">© 2026 Nexis AI.<br>Все права защищены.</p>
+                <p class="footer-copy">© <span id="year">2026</span> Nexis AI.<br>Все права защищены.</p>
             </div>
             <div class="footer-col">
                 <div class="footer-col-title">Продукт</div>
@@ -340,32 +467,32 @@
                 <a href="prices.html">Цены</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Правовая информация</div>
-                <a href="legal/offer.html">Публичная оферта</a>
-                <a href="legal/terms.html">Пользовательское соглашение</a>
-                <a href="legal/privacy.html">Политика конфиденциальности</a>
-                <a href="legal/contacts.html">Реквизиты и контакты</a>
+                <div class="footer-col-title">Правовая</div>
+                <a href="legal/offer.html">Оферта</a>
+                <a href="legal/terms.html">Соглашение</a>
+                <a href="legal/privacy.html">Конфиденциальность</a>
+                <a href="legal/contacts.html">Контакты</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Ссылки на ресурсы</div>
-                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord</a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка</a>
+                <div class="footer-col-title">Ресурсы</div>
+                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord ↗</a>
+                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram ↗</a>
+                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка ↗</a>
             </div>
         </div>
     </div>
 </footer>
 
-<script src="common.js"></script>
-<script>
-document.querySelectorAll('.faq__question').forEach(btn => {
-    btn.addEventListener('click', () => {
-        const item = btn.closest('.faq__item');
-        const wasOpen = item.classList.contains('is-open');
-        document.querySelectorAll('.faq__item').forEach(i => i.classList.remove('is-open'));
-        if (!wasOpen) item.classList.add('is-open');
-    });
-});
-</script>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр скриншота" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Закрыть">✕</button>
+    <img id="lightboxImg" src="" alt="">
+</div>
+
+
+<script src="js/common.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

@@ -3,116 +3,282 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Команды и сценарии — Nexis AI</title>
-    <meta name="theme-color" content="#09090b">
-    <link rel="icon" href="../icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Команды и сценарии — справка Nexis AI</title>
+    <meta name="description" content="Визуальный редактор команд, триггеры, условия и автоматизации.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexis-ai.ru/help/commands.html">
+    <meta name="author" content="Nexis AI">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Nexis AI">
+    <meta property="og:title" content="Команды и сценарии — справка Nexis AI">
+    <meta property="og:description" content="Визуальный редактор команд, триггеры, условия и автоматизации.">
+    <meta property="og:url" content="https://nexis-ai.ru/help/commands.html">
+    <link rel="icon" href="../icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../css/main.css">
 </head>
-<body class="bg-base">
+<body class="no-js">
 
 <header id="header" class="py-4">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="../index.html" class="flex items-center gap-2.5">
-            <img src="../icon.png" alt="Nexis AI" class="w-8 h-8 object-contain">
-            <span class="font-semibold text-[15px] tracking-tight text-white">Nexis<span class="text-accent">.</span>AI</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="../index.html" class="flex items-center gap-3">
+            <span class="w-2 h-2 bg-white"></span>
+            <span class="font-semibold text-[15px] tracking-tight text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden lg:flex items-center gap-8">
             <a href="../index.html" class="nav-tab">Главная</a>
             <a href="../features.html" class="nav-tab">Возможности</a>
             <a href="../news.html" class="nav-tab">Новости</a>
             <a href="../prices.html" class="nav-tab">Цены</a>
             <div class="dropdown">
-                <button class="nav-tab active flex items-center gap-1.5">Справка <i class="fas fa-chevron-down text-[10px] opacity-60"></i></button>
+                <button type="button" class="nav-tab flex items-center gap-1.5">Справка <span class="text-[9px] opacity-60">▼</span></button>
                 <div class="dropdown-menu">
-                    <a href="api-keys.html" class="dropdown-item">API-ключи</a>
-                    <a href="commands.html" class="dropdown-item">Команды</a>
-                    <a href="plugins.html" class="dropdown-item">Плагины</a>
-                    <a href="voice.html" class="dropdown-item">Голос и микрофон</a>
-                    <a href="mobile.html" class="dropdown-item">Мобильное управление</a>
-                    <a href="install.html" class="dropdown-item">Установка</a>
-                    <a href="license.html" class="dropdown-item">Лицензия и вход</a>
+                    <a href="../help/api-keys.html" class="dropdown-item">API-ключи</a>
+                    <a href="../help/commands.html" class="dropdown-item">Команды</a>
+                    <a href="../help/plugins.html" class="dropdown-item">Плагины</a>
+                    <a href="../help/voice.html" class="dropdown-item">Голос и микрофон</a>
+                    <a href="../help/mobile.html" class="dropdown-item">Мобильное управление</a>
+                    <a href="../help/install.html" class="dropdown-item">Установка</a>
+                    <a href="../help/license.html" class="dropdown-item">Лицензия и вход</a>
                 </div>
             </div>
         </nav>
         <div class="flex items-center gap-3">
-            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-4 py-2 text-sm">Получить доступ</a>
-            <button id="navToggle" class="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400" aria-label="Меню"><i class="fas fa-bars"></i></button>
+            <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="hidden sm:inline-flex btn-primary px-5 py-2.5 text-sm"><span>Получить доступ</span></a>
+            <button id="navToggle" type="button" class="lg:hidden w-10 h-10 border border-white/20 flex items-center justify-center text-white" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span class="text-lg">≡</span></button>
         </div>
     </div>
 </header>
 
-<div id="mobileMenu">
+<div id="mobileMenu" aria-hidden="true">
     <div class="flex justify-between items-center mb-8">
-        <span class="text-sm font-medium text-zinc-400 uppercase">Меню</span>
-        <button id="closeMenuBtn" class="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center text-zinc-400"><i class="fas fa-times"></i></button>
+        <span class="text-xs font-medium text-zinc-500 uppercase mono">Меню</span>
+        <button id="closeMenuBtn" type="button" class="w-9 h-9 border border-white/20 flex items-center justify-center text-white" aria-label="Закрыть меню">✕</button>
     </div>
-    <nav class="flex-1 space-y-1">
-        <a href="../index.html" class="mobile-link"><i class="fas fa-home w-5 opacity-60"></i> Главная</a>
-        <a href="../features.html" class="mobile-link"><i class="fas fa-desktop w-5 opacity-60"></i> Возможности</a>
-        <a href="../news.html" class="mobile-link"><i class="fas fa-newspaper w-5 opacity-60"></i> Новости</a>
-        <a href="../prices.html" class="mobile-link"><i class="fas fa-tags w-5 opacity-60"></i> Цены</a>
-        <div class="pt-3">
-            <div class="px-4 text-xs font-medium text-zinc-500 uppercase mb-2">Справка</div>
-            <a href="api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
-            <a href="commands.html" class="mobile-link mobile-sub">Команды</a>
-            <a href="plugins.html" class="mobile-link mobile-sub">Плагины</a>
-            <a href="voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
-            <a href="mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
-            <a href="install.html" class="mobile-link mobile-sub">Установка</a>
-            <a href="license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
+    <nav class="flex-1">
+        <a href="../index.html" class="mobile-link">Главная</a>
+        <a href="../features.html" class="mobile-link">Возможности</a>
+        <a href="../news.html" class="mobile-link">Новости</a>
+        <a href="../prices.html" class="mobile-link">Цены</a>
+        <div class="pt-4">
+            <div class="px-2 text-[10px] font-medium text-zinc-500 uppercase mb-2 mono">Справка</div>
+            <a href="../help/api-keys.html" class="mobile-link mobile-sub">API-ключи</a>
+            <a href="../help/commands.html" class="mobile-link mobile-sub">Команды</a>
+            <a href="../help/plugins.html" class="mobile-link mobile-sub">Плагины</a>
+            <a href="../help/voice.html" class="mobile-link mobile-sub">Голос и микрофон</a>
+            <a href="../help/mobile.html" class="mobile-link mobile-sub">Мобильное управление</a>
+            <a href="../help/install.html" class="mobile-link mobile-sub">Установка</a>
+            <a href="../help/license.html" class="mobile-link mobile-sub">Лицензия и вход</a>
         </div>
     </nav>
+    <div class="pt-6 border-t border-white/10">
+        <a href="https://t.me/norules_nexisaibot" target="_blank" rel="noopener" class="w-full btn-primary px-4 py-3 text-sm"><span>Получить доступ</span></a>
+    </div>
 </div>
 
 <main class="page-content">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
-        <div class="prose">
-            <p class="text-accent text-xs font-medium uppercase tracking-wider mb-2">Справка</p>
+    <section class="page-hero" style="padding-bottom: 2rem;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <p class="section-kicker">Справка</p>
             <h1>Команды и сценарии</h1>
-            <p class="doc-meta">Визуальный редактор цепочек действий и фразы-триггеры.</p>
+        </div>
+    </section>
+    <section class="pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="help-layout">
+        <aside class="help-sidebar">
+            <div class="help-page-title">Команды</div>
+            <nav class="help-toc" role="tablist" aria-label="Разделы">
+                <button type="button" class="help-toc-item active" data-panel="what-is" role="tab" aria-selected="true">Что это</button>
+                <button type="button" class="help-toc-item" data-panel="editor" role="tab" aria-selected="false">Редактор</button>
+                <button type="button" class="help-toc-item" data-panel="triggers" role="tab" aria-selected="false">Триггеры</button>
+                <button type="button" class="help-toc-item" data-panel="blocks" role="tab" aria-selected="false">Шаги</button>
+                <button type="button" class="help-toc-item" data-panel="variables" role="tab" aria-selected="false">Переменные</button>
+                <button type="button" class="help-toc-item" data-panel="run" role="tab" aria-selected="false">Запуск</button>
+                <button type="button" class="help-toc-item" data-panel="safety" role="tab" aria-selected="false">Безопасность</button>
+                <button type="button" class="help-toc-item" data-panel="tips" role="tab" aria-selected="false">Советы</button>
+            </nav>
+        </aside>
+        <div class="help-panels">
+            <div class="help-panel active" data-panel="what-is" role="tabpanel">
+                <div class="prose">
+                    <h1>Что такое команды</h1>
+                    <p class="doc-meta">Сценарии, которые ассистент выполняет целиком по фразе или кнопке.</p>
+                    <p>Команда в Nexis — это сохранённая последовательность шагов: открыть программу, подождать, нажать клавиши, произнести текст, спросить ИИ и т.д. Один раз собрали сценарий — дальше запускаете голосом, из списка или с телефона.</p>
+                    <p>Так вы автоматизируете рутину, которую не хочется каждый раз объяснять «с нуля»: утренний запуск программ, шаблон ответа, подготовка окна к созвону.</p>
+                    <div class="help-note">Команды дополняют «живой» диалог с ИИ, а не заменяют его. Для разовых вопросов удобнее чат; для повторяющихся действий — команда.</div>
 
-            <h2>Что это</h2>
-            <p>Сценарии команд позволяют автоматизировать повторяющиеся действия: открыть приложения, выполнить файловые операции, нажать горячие клавиши, вызвать системные функции. Запуск — голосом, текстом или вручную.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="editor" role="tabpanel">
+                <div class="prose">
+                    <h1>Редактор команд</h1>
+                    <p class="doc-meta">Где создавать и менять сценарии.</p>
+                    <p>Откройте в Nexis вкладку <strong>Команды</strong>. Здесь список ваших сценариев и конструктор, на котором собираются шаги.</p>
+                    <h2>Что можно сделать</h2>
+                    <ul>
+                        <li>создать команду с понятным именем;</li>
+                        <li>добавить, переставить и удалить шаги;</li>
+                        <li>включить или выключить команду, не удаляя её;</li>
+                        <li>запустить тест и посмотреть, на каком шаге сбой;</li>
+                        <li>задать фразы, по которым команда вызывается голосом.</li>
+                    </ul>
+                    <p>Сохраняйте изменения до выхода из раздела. Имена лучше писать по-человечески: «Рабочий день», а не «cmd1».</p>
 
-            <h2>Редактор</h2>
-            <p>В приложении открывается граф (узлы и связи). Типичные блоки:</p>
-            <ul>
-                <li>триггер по фразе;</li>
-                <li>запуск программы / URL;</li>
-                <li>работа с файлами и буфером обмена;</li>
-                <li>системные действия (громкость, окна);</li>
-                <li>задержки, условия, переменные.</li>
-            </ul>
-            <p>Сценарии сохраняются локально и доступны ИИ через SystemAPI (tool-calling), если это разрешено настройками.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="triggers" role="tabpanel">
+                <div class="prose">
+                    <h1>Фразы-триггеры</h1>
+                    <p class="doc-meta">Как запускать команду голосом.</p>
+                    <p>К команде привязываются одна или несколько фраз. Когда распознавание слышит такую фразу (часто после слова активации ассистента), запускается сценарий.</p>
+                    <h2>Как формулировать</h2>
+                    <ul>
+                        <li>коротко и однозначно: «открой рабочий стол» лучше, чем длинный рассказ;</li>
+                        <li>избегайте фраз, которые часто звучат в обычной речи;</li>
+                        <li>добавьте 1–2 синонима, если говорите по-разному;</li>
+                        <li>не делайте две команды на почти одинаковые фразы — будет путаница.</li>
+                    </ul>
+                    <div class="help-note">Если команда «не слышит» фразу, сначала проверьте микрофон и слово активации в справке «Голос», и только потом усложняйте триггеры.</div>
 
-            <h2>Фразы-триггеры</h2>
-            <p>Назначьте одну или несколько фраз. При распознавании речи или вводе в чат движок сопоставляет текст и запускает соответствующий граф. Можно комбинировать с wake-word и push-to-talk.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="blocks" role="tabpanel">
+                <div class="prose">
+                    <h1>Шаги сценария</h1>
+                    <p class="doc-meta">Из чего обычно состоит команда.</p>
+                    <p>Набор доступных блоков зависит от версии, но по смыслу это:</p>
+                    <ul>
+                        <li>открыть приложение или сайт;</li>
+                        <li>нажать клавишу или сочетание клавиш;</li>
+                        <li>ввести текст в активное окно;</li>
+                        <li>подождать секунды (пока программа успеет открыться);</li>
+                        <li>произнести готовую фразу голосом;</li>
+                        <li>запросить текст у ИИ и использовать ответ дальше.</li>
+                    </ul>
+                    <p>Порядок блоков = порядок выполнения. Между действиями с окнами почти всегда нужна короткая пауза — иначе клик «улетит» мимо.</p>
+                    <h2>Совет по сложности</h2>
+                    <p>Лучше три надёжных коротких команды, чем один огромный сценарий на двадцать шагов, который сложно отладить.</p>
 
-            <h2>Безопасность</h2>
-            <p>Опасные действия (удаление файлов, системные команды) лучше сопровождать протоколом подтверждения — ассистент спросит перед выполнением. Не давайте сценариям неограниченный доступ без необходимости.</p>
+                </div>
+            </div>
+            <div class="help-panel" data-panel="variables" role="tabpanel">
+                <div class="prose">
+                    <h1>Переменные</h1>
+                    <p class="doc-meta">Подстановка значений в шаги команды — подробно, с нуля.</p>
 
-            <h2>Советы</h2>
-            <ul>
-                <li>Начинайте с простых цепочек из 2–3 шагов.</li>
-                <li>Используйте понятные имена узлов и переменных.</li>
-                <li>Проверяйте сценарий вручную перед тем, как привязывать к голосу.</li>
-            </ul>
+                    <h2>Зачем они нужны</h2>
+                    <p>Без переменных команда всегда делает одно и то же: открывает один сайт, вставляет один и тот же текст. С переменными один сценарий подстраивается под то, что вы сказали.</p>
+                    <p>Пример: фраза «найди рецепт борща». Команде не нужно знать все рецепты заранее — в шаг поиска подставляется кусок «рецепт борща», который пришёл из вашей речи.</p>
+
+                    <h2>Откуда берётся значение</h2>
+                    <ul>
+                        <li><strong>Из фразы-триггера</strong> — часть сказанного после ключевых слов (то, что вы «досказали»).</li>
+                        <li><strong>Из предыдущего шага</strong> — ответ ИИ, результат действия, текст, который сценарий уже получил.</li>
+                        <li><strong>Заданное заранее</strong> — постоянное значение, которое вы сами прописали в команде (реже нужно, но бывает).</li>
+                    </ul>
+                    <p>В редакторе переменная обычно выглядит как имя в фигурных скобках или в отдельном поле «подставить …» — точный вид зависит от версии конструктора, смысл один: «сюда подставь значение во время запуска».</p>
+
+                    <h2>Простой сценарий</h2>
+                    <ol class="help-steps">
+                        <li>Создайте команду с триггером вроде «найди …» или «открой сайт …» (как позволяет редактор).</li>
+                        <li>Добавьте шаг, где есть поле для текста, адреса или запроса.</li>
+                        <li>В это поле вставьте не готовый текст, а переменную с «хвостом» вашей фразы.</li>
+                        <li>Сохраните и произнесите триггер с разным окончанием: «найди погоду в Сочи», «найди курс доллара».</li>
+                        <li>Убедитесь, что в шаг попала именно разная часть, а не одна и та же строка.</li>
+                    </ol>
+
+                    <h2>Пустая переменная — частая ловушка</h2>
+                    <p>Если человек сказал только «найди» и замолчал, подставлять нечего. Тогда сценарий может открыть пустой поиск или вставить пустой текст. Поэтому:</p>
+                    <ul>
+                        <li>продумайте запасной шаг: сказать «не расслышал, повтори» и <strong>остановить</strong> команду;</li>
+                        <li>не делайте сразу опасное действие (отправка, удаление) на сырой переменной;</li>
+                        <li>для теста сначала выведите или озвучьте значение переменной, чтобы увидеть, что реально подставилось.</li>
+                    </ul>
+
+                    <h2>Имена и читаемость</h2>
+                    <p>Называйте переменные понятно: <em>запрос</em>, <em>имя_приложения</em>, <em>текст_сообщения</em>. Через месяц «x1» и «tmp» превратятся в загадку.</p>
+                    <p>Одна переменная — одна роль. Не используйте одно и то же имя и для «что искали», и для «что ответил ИИ».</p>
+
+                    <h2>Переменные и ИИ</h2>
+                    <p>Частый приём: скормить переменную в шаг «спросить ИИ» («кратко объясни: …») и дальше произнести или вставить ответ. Так команда становится гибкой, но зависит от ключа API и качества формулировки.</p>
+                    <p>Пишите промпт жёстко: «ответь одним абзацем», «только список», иначе следующий шаг получит слишком длинный или «размытый» текст.</p>
+
+                    <h2>Чего делать не стоит</h2>
+                    <ul>
+                        <li>подставлять в переменные пароли, PIN, ключи API и номера карт;</li>
+                        <li>строить на переменной шаги оплаты, удаления файлов, отправки сообщений без подтверждения;</li>
+                        <li>надеяться, что распознавание речи всегда идеально — закладывайте короткие чёткие формулировки.</li>
+                    </ul>
+
+                    <div class="help-note"><strong>Как отлаживать:</strong> запустите команду из списка (не голосом), подставьте тестовую фразу, посмотрите каждый шаг. Если ломается только голосом — проблема в распознавании или триггере, а не в самой переменной.</div>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="run" role="tabpanel">
+                <div class="prose">
+                    <h1>Как запустить команду</h1>
+                    <p class="doc-meta">Голос, интерфейс, телефон.</p>
+                    <ul>
+                        <li><strong>Голосом</strong> — произнесите триггер (обычно после имени ассистента).</li>
+                        <li><strong>Из приложения</strong> — кнопка запуска в списке команд, удобно для теста.</li>
+                        <li><strong>С телефона</strong> — если включено мобильное управление и команда видна в панели.</li>
+                    </ul>
+                    <p>Во время выполнения не дергайте мышь без необходимости: часть шагов кликает по координатам или активному окну.</p>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="safety" role="tabpanel">
+                <div class="prose">
+                    <h1>Безопасность</h1>
+                    <p class="doc-meta">Сценарий действует от вашего имени.</p>
+                    <p>Команда может нажимать клавиши, открывать программы и вводить текст. Это удобно — и опасно, если сценарий составлен неаккуратно или взят из недоверенного источника.</p>
+                    <ul>
+                        <li>не добавляйте шаги «удалить файлы» / «подтвердить оплату» без явной необходимости;</li>
+                        <li>не запускайте чужие готовые сценарии, не прочитав каждый шаг;</li>
+                        <li>для рискованных действий включайте подтверждение, если оно есть в настройках;</li>
+                        <li>на общем компьютере отключайте голосовой автозапуск чувствительных команд.</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="help-panel" data-panel="tips" role="tabpanel">
+                <div class="prose">
+                    <h1>Практические советы</h1>
+                    <p class="doc-meta">Как сделать команды стабильными.</p>
+                    <ul>
+                        <li>Собирайте по 2–4 шага, проверяйте, затем наращивайте.</li>
+                        <li>После обновления Windows или Nexis прогоните важные сценарии тестом.</li>
+                        <li>Имена и триггеры пишите так, чтобы через месяц было понятно.</li>
+                        <li>Если шаг «открыть программу» нестабилен — проверьте, что ярлык/путь не менялись.</li>
+                        <li>Дублируйте критичные команды экспортом или скриншотом списка — на случай сброса.</li>
+                    </ul>
+
+                </div>
+            </div>
         </div>
     </div>
+        </div>
+    </section>
 </main>
 
 <footer>
     <div class="footer-main">
         <div class="footer-grid">
             <div>
-                <div class="footer-brand flex items-center gap-2.5">
-                    <img src="../icon.png" alt="" class="w-7 h-7 object-contain">
-                    <span class="font-semibold text-sm text-white">Nexis.AI</span>
+                <div class="flex items-center gap-3 mb-5">
+                    <span class="w-2 h-2 bg-white"></span>
+                    <span class="font-semibold text-sm text-white mono uppercase">Nexis<span class="text-zinc-500">.ai</span></span>
                 </div>
-                <p class="footer-copy">© 2026 Nexis AI.<br>Все права защищены.</p>
+                <p class="footer-copy">© <span id="year">2026</span> Nexis AI.<br>Все права защищены.</p>
             </div>
             <div class="footer-col">
                 <div class="footer-col-title">Продукт</div>
@@ -122,22 +288,22 @@
                 <a href="../prices.html">Цены</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Правовая информация</div>
-                <a href="../legal/offer.html">Публичная оферта</a>
-                <a href="../legal/terms.html">Пользовательское соглашение</a>
-                <a href="../legal/privacy.html">Политика конфиденциальности</a>
-                <a href="../legal/contacts.html">Реквизиты и контакты</a>
+                <div class="footer-col-title">Правовая</div>
+                <a href="../legal/offer.html">Оферта</a>
+                <a href="../legal/terms.html">Соглашение</a>
+                <a href="../legal/privacy.html">Конфиденциальность</a>
+                <a href="../legal/contacts.html">Контакты</a>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Ссылки на ресурсы</div>
-                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord</a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка</a>
+                <div class="footer-col-title">Ресурсы</div>
+                <a href="https://discord.gg/VB4dBfmUE" target="_blank" rel="noopener">Discord ↗</a>
+                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener">Telegram ↗</a>
+                <a href="https://t.me/excmd" target="_blank" rel="noopener">Поддержка ↗</a>
             </div>
         </div>
     </div>
 </footer>
 
-<script src="../common.js"></script>
+<script src="../js/common.js"></script>
 </body>
 </html>
