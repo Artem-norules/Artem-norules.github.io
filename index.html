@@ -9,12 +9,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./css/styles.css">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
 <!-- GRAIN -->
 <div class="grain"></div>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-content">
+    <div class="preloader-num" id="preloaderNum">000</div>
+    <div class="preloader-tag">LOADING / NORULES</div>
+  </div>
+</div>
 
 <!-- PROGRESS -->
 <div class="progress" id="progress"></div>
@@ -271,7 +279,7 @@
       <article class="stack-card">
         <div class="stack-card-inner">
           <div class="stack-visual stack-visual--nexis">
-            <img src="./images/nexis.jpg" alt="Nexis AI" class="stack-visual-img" loading="lazy">
+            <img src="images/nexis.jpg" alt="Nexis AI" class="stack-visual-img" loading="lazy">
           </div>
           <div class="stack-body">
             <span class="stack-tag">C++ // NEURAL NETWORK</span>
@@ -291,7 +299,7 @@
       <article class="stack-card">
         <div class="stack-card-inner">
           <div class="stack-visual stack-visual--cortex">
-            <img src="./images/cortex.jpg" alt="Cortex AI" class="stack-visual-img" loading="lazy">
+            <img src="images/cortex.jpg" alt="Cortex AI" class="stack-visual-img" loading="lazy">
           </div>
           <div class="stack-body">
             <span class="stack-tag">PYTHON // API INTEGRATION</span>
@@ -311,7 +319,7 @@
       <article class="stack-card">
         <div class="stack-card-inner">
           <div class="stack-visual stack-visual--white">
-            <img src="./images/whitebot.jpg" alt="White Bot" class="stack-visual-img stack-visual-img--round" loading="lazy">
+            <img src="images/whitebot.jpg" alt="White Bot" class="stack-visual-img stack-visual-img--round" loading="lazy">
           </div>
           <div class="stack-body">
             <span class="stack-tag">BOT MODULE // ASYNCIO</span>
@@ -331,7 +339,7 @@
       <article class="stack-card">
         <div class="stack-card-inner">
           <div class="stack-visual stack-visual--neural">
-            <img src="./images/deepseek.jpg" alt="DeepSeek · Gemini · Grok 4" class="stack-visual-img stack-visual-img--round" loading="lazy">
+            <img src="images/deepseek.jpg" alt="DeepSeek · Gemini · Grok 4" class="stack-visual-img stack-visual-img--round" loading="lazy">
           </div>
           <div class="stack-body">
             <span class="stack-tag">MULTI-API // GATEWAY</span>
@@ -448,6 +456,7 @@
     <span class="footer-right">artem-norules.github.io</span>
   </div>
 </footer>
-<script src="./js/main.js" defer></script>
+
+<script src="js/main.js"></script>
 </body>
 </html>

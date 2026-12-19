@@ -6,7 +6,29 @@
   const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
 
   /* =====================================================
-     1. SCROLL PROGRESS + HEADER
+     1. PRELOADER
+     ===================================================== */
+  const preloader = $('#preloader');
+  const preloaderNum = $('#preloaderNum');
+  let preloadValue = 0;
+
+  const preloadInterval = setInterval(() => {
+    preloadValue += Math.ceil((100 - preloadValue) * 0.14);
+    if (preloadValue >= 100) {
+      preloadValue = 100;
+      clearInterval(preloadInterval);
+      preloader.classList.add('done');
+      setTimeout(() => {
+        preloader.classList.add('hidden');
+        document.body.classList.add('loaded');
+      }, 350);
+      setTimeout(() => preloader.remove(), 1400);
+    }
+    preloaderNum.textContent = String(preloadValue).padStart(3, '0');
+  }, 32);
+
+  /* =====================================================
+     2. SCROLL PROGRESS + HEADER
      ===================================================== */
   const progress = $('#progress');
   const header = $('#header');
@@ -53,7 +75,7 @@
   });
 
   /* =====================================================
-     3. SPLIT TEXT (HERO TITLE) + start entrance
+     4. SPLIT TEXT (HERO TITLE)
      ===================================================== */
   const heroTitle = $('#heroTitle');
   if (heroTitle) {
@@ -69,12 +91,6 @@
       heroTitle.appendChild(wrap);
     });
   }
-  // Force layout, then trigger CSS entrance animations
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      document.body.classList.add('loaded');
-    });
-  });
 
   /* =====================================================
      5. REVEAL OBSERVER
