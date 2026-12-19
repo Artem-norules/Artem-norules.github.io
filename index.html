@@ -1,412 +1,462 @@
 <!DOCTYPE html>
-<html lang="ru" class="scroll-smooth">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    
-    <title>Norules (Артем Норулес) — Портфолио разработчика Python, Unity, C++</title>
-    
-    <meta name="description" content="Norules (Артем Норулес / Artem Norules) — 17-летний Python-разработчик и Unity геймдев. Создаю Telegram-ботов, скрипты автоматизации, игры и AI-проекты. Портфолио, услуги и контакты.">
-    
-    <meta name="keywords" content="Norules, Артем Норулес, Artem Norules, artem norules, норулес, python разработчик, unity геймдев, telegram бот python, c++ разработка, портфолио программиста, junior developer">
-    
-    <meta name="author" content="Артем Норулес (Norules)">
-    <meta name="robots" content="index, follow">
-    
-    <meta property="og:title" content="Norules (Артем Норулес) — Портфолио разработчика">
-    <meta property="og:description" content="17-летний разработчик Python, Unity, C++ и ИИ. Смотрите проекты Norules.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://artem-norules.github.io">
-    <meta property="og:site_name" content="Norules">
-    
-    <link rel="icon" href="logo.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        heading: ['Unbounded', 'sans-serif'],
-                    },
-                    colors: {
-                        cyberDark: '#0b090c',
-                        cyberBlack: '#0D0D0D',
-                        purpleDark: '#4b31a2',
-                        purpleMid: '#6244c4',
-                        purpleLight: '#785bda',
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="css/style.css">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "@id": "https://artem-norules.github.io/#website",
-          "url": "https://artem-norules.github.io/",
-          "name": "Norules",
-          "description": "Портфолио разработчика Python, Unity, C++ и ИИ — Артем Норулес (Norules).",
-          "inLanguage": "ru-RU",
-          "publisher": {
-            "@id": "https://artem-norules.github.io/#person"
-          }
-        },
-        {
-          "@type": "Person",
-          "@id": "https://artem-norules.github.io/#person",
-          "name": "Артем Кузьмин",
-          "alternateName": ["Norules", "Артем Норулес", "Artem Norules"],
-          "url": "https://artem-norules.github.io/",
-          "image": "https://artem-norules.github.io/logo.jpg",
-          "jobTitle": "Python / Unity / C++ Developer",
-          "description": "17-летний разработчик: Python-скрипты, Telegram-боты, Unity, C++, AI-интеграции, сайты и приложения.",
-          "knowsAbout": [
-            "Python",
-            "Unity",
-            "C++",
-            "C#",
-            "Telegram Bots",
-            "AI integrations",
-            "Android",
-            "Windows applications",
-            "Web development"
-          ],
-          "sameAs": [
-            "https://github.com/Artem-norules",
-            "https://t.me/NorulesHu",
-            "https://www.youtube.com/@Norules_OfficialChannel",
-            "https://www.tiktok.com/@norulesss1"
-          ]
-        }
-      ]
-    }
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NORULES — Портфолио</title>
+<meta name="description" content="Артём Кузьмин (NORULES) — Python, C++, Unity, AI-интеграции, Telegram-боты. Проекты Nexis AI, Cortex AI, White Bot.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000'/%3E%3Ctext x='50' y='70' font-size='64' font-family='Arial' font-weight='900' fill='%23a78bfa' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<div id="pageTransition" class="fixed inset-0 bg-[#0b090c] z-[9999] flex flex-col items-center justify-center transition-opacity duration-500 opacity-100 pointer-events-none">
-    <div class="w-12 h-12 border-4 border-purpleDark border-t-purpleLight rounded-full animate-spin mb-4"></div>
-    <div class="text-purpleLight font-heading text-xs uppercase tracking-[0.3em] animate-pulse">Establishing Node...</div>
+<!-- GRAIN -->
+<div class="grain"></div>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-content">
+    <div class="preloader-num" id="preloaderNum">000</div>
+    <div class="preloader-tag">LOADING / NORULES</div>
+  </div>
 </div>
 
-<canvas id="particleCanvas" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
+<!-- PROGRESS -->
+<div class="progress" id="progress"></div>
 
-<div id="sideMenu" class="fixed top-0 right-0 h-full w-full sm:w-80 z-[100] translate-x-full transition-transform duration-500 ease-out p-6 sm:p-8 flex flex-col justify-between" style="background: rgba(11, 9, 12, 0.95); backdrop-filter: blur(24px); border-left: 1px solid rgba(120, 91, 218, 0.2);">
-    <div>
-        <div class="flex justify-between items-center border-b border-white/10 pb-6 mb-6">
-            <span class="font-heading font-bold text-sm tracking-widest text-white">МАРШРУТИЗАЦИЯ</span>
-            <button id="closeMenuBtn" class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 hover:border-purpleLight/50 text-gray-400 hover:text-white transition-all" aria-label="Закрыть меню">
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
-        <nav class="space-y-3">
-            <a href="index.html" class="flex items-center gap-4 p-3.5 rounded-xl border border-purpleLight/40 bg-purpleDark/10 text-white font-heading font-medium text-xs sm:text-sm transition-all shadow-[0_0_15px_rgba(120,91,218,0.2)]">
-                <i class="fas fa-home text-purpleLight"></i> Главная
-            </a>
-            <a href="#skills" class="flex lg:hidden items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all">
-                <i class="fas fa-bolt"></i> Что умею
-            </a>
-            <a href="#about" class="flex lg:hidden items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all">
-                <i class="fas fa-user"></i> Обо мне
-            </a>
-            <a href="#pricing" class="flex lg:hidden items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all">
-                <i class="fas fa-tags"></i> Тарифы
-            </a>
-            <a href="#community" class="flex lg:hidden items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all">
-                <i class="fas fa-network-wired"></i> Хаб
-            </a>
-            <a href="projects.html" class="flex items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all group">
-                <i class="fas fa-project-diagram group-hover:text-purpleLight transition-colors"></i> Мои Проекты
-            </a>
-        </nav>
-    </div>
-
-    <div class="space-y-4 border-t border-white/5 pt-6">
-        <div class="grid grid-cols-2 gap-3 lg:hidden">
-            <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="text-center text-[11px] font-heading font-medium border border-white/10 px-4 py-3 rounded-xl text-gray-300">
-                Связаться
-            </a>
-            <a href="https://www.donationalerts.com/r/norulesss" target="_blank" rel="noopener noreferrer" class="text-center text-[11px] font-heading font-medium bg-cyber-gradient px-4 py-3 rounded-xl text-white">
-                Донат <i class="fas fa-coffee ml-0.5"></i>
-            </a>
-        </div>
-        <div class="text-[10px] font-mono text-gray-500 text-center">
-            SYSTEM NODE: ACTIVE // LINK DEPLOYED
-        </div>
-    </div>
-</div>
-
-<header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/0 bg-transparent py-4 sm:py-6">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
-        <a href="index.html" class="font-heading font-bold text-lg sm:text-xl tracking-wider text-white flex items-center gap-2">
-            NORULES<span class="text-cyber-gradient font-black">.</span>
-        </a>
-
-        <nav class="hidden lg:flex items-center gap-8 glass-panel py-2 px-6 rounded-full bg-white/5 border border-white/10">
-            <a href="#home" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Главная</a>
-            <a href="#skills" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Что умею</a>
-            <a href="#about" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Обо мне</a>
-            <a href="#pricing" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Тарифы</a>
-            <a href="#community" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Хаб</a>
-        </nav>
-
-        <div class="flex items-center gap-2 sm:gap-4">
-            <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-block text-xs font-heading font-medium border border-white/10 hover:border-purpleLight/50 px-5 py-2.5 rounded-full transition-all text-gray-300 hover:text-white backdrop-blur-md">
-                Связаться
-            </a>
-            <a href="https://www.donationalerts.com/r/norulesss" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-block text-xs font-heading font-medium bg-cyber-gradient px-5 py-2.5 rounded-full text-white shadow-lg transition-all hover:scale-105">
-                Поддержать <i class="fas fa-coffee ml-1"></i>
-            </a>
-            <button id="menuBtn" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:border-purpleLight/50 flex items-center justify-center text-gray-300 hover:text-white transition-all backdrop-blur-md" aria-label="Открыть меню">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </div>
+<!-- HEADER -->
+<header class="header" id="header">
+  <a href="#" class="logo">NORULES</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">
+    <span>МЕНЮ</span>
+    <span class="menu-icon"><span></span><span></span></span>
+  </button>
 </header>
 
-<section id="home" class="relative min-h-screen flex items-center pt-24 pb-12 z-10 overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <div class="lg:col-span-7 space-y-6 sm:space-y-8 text-center lg:text-left z-10 order-2 lg:order-1">
-            <h1 class="font-heading font-black text-3xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tight">
-                Привет, я <br class="hidden lg:block"><span class="shiny-text">NORULES</span>
-            </h1>
-
-            <p class="text-gray-400 text-base sm:text-lg md:text-xl max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
-                Студент 2 курса, глубоко увлечённый архитектурой кода. Проектирую производительные скрипты, которые решают реальные задачи, и параллельно погружаюсь в геймдев-инженерию на базе экосистемы Unity.
-            </p>
-
-            <div class="flex flex-wrap justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
-                <a href="https://github.com/Artem-norules" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl glass-panel flex items-center justify-center text-lg sm:text-xl text-gray-400 hover:text-white" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl glass-panel flex items-center justify-center text-lg sm:text-xl text-gray-400 hover:text-white" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
-                <a href="https://www.youtube.com/@Norules_OfficialChannel" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl glass-panel flex items-center justify-center text-lg sm:text-xl text-gray-400 hover:text-white" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                <a href="https://steamcommunity.com/id/VirusTrojanVirusTrojan/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl glass-panel flex items-center justify-center text-lg sm:text-xl text-gray-400 hover:text-white" aria-label="Steam"><i class="fab fa-steam"></i></a>
-                <a href="https://www.tiktok.com/@norulesss1?_t=ZP-8w4gm6m6OJK&_r=1" target="_blank" rel="noopener noreferrer" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl glass-panel flex items-center justify-center text-lg sm:text-xl text-gray-400 hover:text-white" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-            </div>
-
-            <div class="pt-4">
-                <a href="#skills" class="w-full sm:w-auto inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl bg-cyber-gradient font-heading font-medium text-sm transition-all hover:scale-105 group">
-                    Развернуть Систему <i class="fas fa-arrow-right text-xs transform group-hover:translate-x-1 transition-transform"></i>
-                </a>
-            </div>
-        </div>
-
-        <!-- Avatar with dynamic 3D tilt (desktop only) — whole card tilts -->
-        <div class="lg:col-span-5 flex justify-center lg:justify-end z-10 order-1 lg:order-2 pt-6 lg:pt-0">
-            <div class="avatar-container relative w-48 h-48 xs:w-64 xs:h-64 sm:w-80 sm:h-80 md:w-85 md:h-85">
-                <div class="absolute inset-0 rounded-3xl bg-gradient-to-tr from-purpleDark via-purpleMid to-purpleLight opacity-30 blur-2xl pointer-events-none"></div>
-                <div class="avatar-inner relative w-full h-full rounded-[1.5rem] sm:rounded-[2rem] border border-purpleLight/30 shadow-[0_0_40px_rgba(75,49,162,0.25)]">
-                    <img src="logo.jpg" alt="Norules Avatar" class="avatar-img w-full h-full object-cover block rounded-[1.4rem] sm:rounded-[1.9rem]" loading="eager" width="320" height="320">
-                </div>
-            </div>
-        </div>
+<!-- MENU -->
+<nav class="menu" id="menu">
+  <div class="menu-inner">
+    <a href="#about" class="menu-link">
+      <span class="menu-num">01</span>
+      <span class="menu-text">Обо мне</span>
+      <span class="menu-arrow">↗</span>
+    </a>
+    <a href="#skills" class="menu-link">
+      <span class="menu-num">02</span>
+      <span class="menu-text">Стек</span>
+      <span class="menu-arrow">↗</span>
+    </a>
+    <a href="#projects" class="menu-link">
+      <span class="menu-num">03</span>
+      <span class="menu-text">Проекты</span>
+      <span class="menu-arrow">↗</span>
+    </a>
+    <a href="#pricing" class="menu-link">
+      <span class="menu-num">04</span>
+      <span class="menu-text">Тарифы</span>
+      <span class="menu-arrow">↗</span>
+    </a>
+    <a href="#contact" class="menu-link">
+      <span class="menu-num">05</span>
+      <span class="menu-text">Контакты</span>
+      <span class="menu-arrow">↗</span>
+    </a>
+    <div class="menu-footer">
+      <span>artem-norules.github.io</span>
+      <span>2026</span>
     </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="constellation"></canvas>
+
+  <div class="wrap hero-inner">
+    <div class="hero-eyebrow">FULL-STACK · 17 Y.O. · MOTION-MINDED</div>
+    <h1 class="hero-title" id="heroTitle">NORULES</h1>
+    <div class="hero-underline"></div>
+    <p class="hero-sub">
+      Студент 2 курса, глубоко увлечённый архитектурой кода. Проектирую
+      производительные скрипты, которые решают реальные задачи, и
+      параллельно погружаюсь в геймдев-инженерию на базе Unity.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary magnet">Смотреть проекты <span>→</span></a>
+      <a href="#contact" class="btn btn-ghost magnet">Связаться</a>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <div class="scroll-hint">SCROLL</div>
+  </div>
 </section>
 
-<section id="skills" class="py-16 sm:py-32 relative z-10 bg-cyberBlack/40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative">
-        <!-- SVG lines: hub under title → each skill card (desktop) -->
-        <svg id="skillsLines" class="hidden lg:block absolute inset-0 w-full h-full pointer-events-none z-[1]" aria-hidden="true"></svg>
-
-        <div class="text-center max-w-3xl mx-auto mb-20 sm:mb-28 relative z-10 reveal">
-            <h2 class="font-heading font-black text-2xl sm:text-5xl mb-3 sm:mb-4">ЧТО Я <span class="text-cyber-gradient">УМЕЮ</span></h2>
-            <p class="text-gray-400 font-light text-sm sm:text-base">Проектирование и развёртывание программных модулей различного уровня сложности</p>
-            <div id="skillsHub" class="mx-auto mt-8 w-2.5 h-2.5 rounded-full bg-white shadow-[0_0_12px_rgba(255,255,255,0.6)] hidden lg:block"></div>
-        </div>
-
-        <div id="skillsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 relative z-10">
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fab fa-python"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Python Скрипты</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Автоматизация рутинных задач, парсинг данных, разработка Telegram/Discord ботов и бэкенд решений.</p>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fas fa-cubes"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Unity & C# Game Dev</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Создание игровых механик, проектирование интерактивных пространств и изучение ООП концепций.</p>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-sm font-heading font-black text-purpleLight mb-4 sm:mb-6">C++</div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Разработка на C++</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Изучение фундаментальных алгоритмов, оптимизации производительности, работы с памятью и ООП.</p>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fas fa-brain"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">AI Agent Integrations</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Интеграция сторонних нейросетевых API моделей, создание умных ассистентов нового поколения.</p>
-                </div>
-            </div>
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fab fa-windows"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Windows-приложения</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Разработка десктопных приложений под Windows: утилиты, интерфейсы, автоматизация и упаковка в удобный установщик.</p>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fab fa-android"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Android-приложения</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Создание мобильных приложений под Android: экраны, логика, работа с API и сборка готового APK/AAB.</p>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fas fa-globe"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Сайты и хостинг</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Вёрстка и разработка сайтов, подключение домена, настройка хостинга, SSL и публикация проекта в сеть.</p>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel card-glow p-6 sm:p-8 rounded-2xl relative group flex flex-col justify-between" onmousemove="updateGlow(event, this)">
-                <div class="skill-card-anchor absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-white/80 shadow-[0_0_8px_rgba(255,255,255,0.5)] hidden lg:block"></div>
-                <div>
-                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purpleDark/20 border border-purpleLight/30 flex items-center justify-center text-xl sm:text-2xl text-purpleLight mb-4 sm:mb-6"><i class="fas fa-code-branch"></i></div>
-                    <h3 class="font-heading font-bold text-base sm:text-lg mb-2 sm:mb-3">Доработка кода</h3>
-                    <p class="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">Разбор чужого или старого проекта: исправление багов, рефакторинг, оптимизация и добавление нового функционала.</p>
-                </div>
-            </div>
-        </div>
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      <span>PYTHON</span><span>·</span><span>C++</span><span>·</span>
+      <span>UNITY</span><span>·</span><span>AI</span><span>·</span>
+      <span>BOTS</span><span>·</span><span>WEB</span><span>·</span>
     </div>
-</section>
-
-<section id="about" class="py-16 sm:py-32 relative z-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="glass-panel rounded-3xl p-6 sm:p-8 md:p-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative overflow-hidden">
-            <div class="lg:col-span-7 space-y-4 sm:space-y-6 reveal">
-                <div class="text-purpleLight font-heading text-[10px] sm:text-xs uppercase tracking-wider">Системные Спецификации</div>
-                <h2 class="font-heading font-black text-xl sm:text-4xl">АРТЁМ КУЗЬМИН // <span class="text-cyber-gradient">NORULES</span></h2>
-                <div class="space-y-3 sm:space-y-4 text-gray-300 font-light leading-relaxed text-sm sm:text-base">
-                    <p>Привет! Мне 17 лет, я студент 2 курса. Мой путь в разработке начался около 3х лет назад, и каждый день я модифицирую и улучшаю свой стек технологий.</p>
-                    <p>Фокусируюсь на создании чистого, модульного кода, который решает реальные задачи. Параллельно погружаюсь в геймдев-инженерию на базе экосистемы Unity.</p>
-                </div>
-                <div class="grid grid-cols-2 gap-4 sm:gap-6 pt-4">
-                    <div class="border-l-2 border-purpleLight pl-3 sm:pl-4"><div class="font-heading font-bold text-base sm:text-xl text-white">17 лет</div><div class="text-[11px] text-gray-400">Возраст</div></div>
-                    <div class="border-l-2 border-purpleLight pl-3 sm:pl-4"><div class="font-heading font-bold text-base sm:text-xl text-white">2 курс</div><div class="text-[11px] text-gray-400">Академический статус</div></div>
-                </div>
-            </div>
-            <div class="lg:col-span-5 bg-cyberBlack/60 rounded-2xl p-5 sm:p-6 border border-white/5 space-y-3 sm:space-y-4 reveal">
-                <div class="font-heading font-bold text-xs sm:text-sm tracking-wide text-white border-b border-white/10 pb-3 flex items-center justify-between">
-                    <span>SYSTEM DESCRIPTOR</span> <span class="text-[10px] text-green-400 bg-green-500/10 px-2 py-0.5 rounded">ONLINE</span>
-                </div>
-                <div class="space-y-2.5 text-xs font-mono text-gray-400">
-                    <div class="flex justify-between"><span>[OS]:</span> <span class="text-white">Windows 10</span></div>
-                    <div class="flex justify-between"><span>[MAIN LANGUAGE]:</span> <span class="text-white">Русский (RU)</span></div>
-                    <div class="flex justify-between"><span>[IDE]:</span> <span class="text-white">CLion / PyCharm</span></div>
-                    <div class="flex justify-between"><span>[STATUS]:</span> <span class="text-purpleLight">Постоянное обучение</span></div>
-                </div>
-            </div>
-        </div>
+    <div class="marquee-content" aria-hidden="true">
+      <span>PYTHON</span><span>·</span><span>C++</span><span>·</span>
+      <span>UNITY</span><span>·</span><span>AI</span><span>·</span>
+      <span>BOTS</span><span>·</span><span>WEB</span><span>·</span>
     </div>
-</section>
+  </div>
+</div>
 
-<section id="pricing" class="py-16 sm:py-32 relative z-10 bg-cyberBlack/20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-20 reveal">
-            <h2 class="font-heading font-black text-2xl sm:text-5xl mb-3 sm:mb-4">ТАРИФНЫЕ <span class="text-cyber-gradient">ПЛАНЫ</span></h2>
-            <p class="text-gray-400 font-light text-sm sm:text-base">Доступные форматы сотрудничества и разработки цифровых продуктов</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-stretch pt-4 md:pt-0">
-            <div class="glass-panel p-6 sm:p-8 rounded-2xl flex flex-col justify-between relative group" onmousemove="updateGlow(event, this)">
-                <div>
-                    <div class="text-[10px] font-heading text-purpleLight uppercase tracking-wider mb-1">Light Core</div>
-                    <h3 class="font-heading font-bold text-lg sm:text-xl mb-3">Базовый</h3>
-                    <div class="font-heading font-black text-xl sm:text-2xl text-white mb-4 sm:mb-6">от 490 ₽</div>
-                    <ul class="space-y-2.5 text-xs sm:text-sm text-gray-400 mb-6 sm:mb-8">
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Скрипт под ключ за 3 дня</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Базовая интеграция с 1 сервисом</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Гарантия работоспособности 1 месяц</li>
-                    </ul>
-                </div>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="w-full text-center text-xs font-heading font-medium border border-white/10 py-3.5 rounded-xl text-gray-300 block bg-white/5 sm:bg-transparent">Быстрый старт</a>
-            </div>
-
-            <div class="glass-panel p-6 sm:p-8 rounded-2xl flex flex-col justify-between relative border-purpleLight/40 shadow-[0_0_40px_rgba(75,49,162,0.15)] md:-translate-y-4 group" onmousemove="updateGlow(event, this)">
-                <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-cyber-gradient text-white text-[9px] font-heading font-bold py-1 px-4 rounded-full uppercase tracking-widest shadow-lg">RECOMMENDED</div>
-                <div class="pt-2 md:pt-0">
-                    <div class="text-[10px] font-heading text-purpleLight uppercase tracking-wider mb-1">Advanced Agent</div>
-                    <h3 class="font-heading font-bold text-lg sm:text-xl mb-3">Полная Автоматизация</h3>
-                    <div class="font-heading font-black text-xl sm:text-2xl text-white mb-4 sm:mb-6">Обсуждаемо</div>
-                    <ul class="space-y-2.5 text-xs sm:text-sm text-gray-400 mb-6 sm:mb-8">
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Автоматизация рутины (экономия 20+ часов/мес)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Интеграция с CRM / Базами данных</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Настройка под ваш бизнес-процесс</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Приоритетная поддержка</li>
-                    </ul>
-                </div>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="w-full text-center text-xs font-heading font-medium bg-cyber-gradient py-3.5 rounded-xl text-white block shadow-lg">Начать проект</a>
-            </div>
-
-            <div class="glass-panel p-6 sm:p-8 rounded-2xl flex flex-col justify-between relative group" onmousemove="updateGlow(event, this)">
-                <div>
-                    <div class="text-[10px] font-heading text-purpleLight uppercase tracking-wider mb-1">Custom Space</div>
-                    <h3 class="font-heading font-bold text-lg sm:text-xl mb-3">Индивидуальный</h3>
-                    <div class="font-heading font-black text-xl sm:text-2xl text-white mb-4 sm:mb-6">По ТЗ</div>
-                    <ul class="space-y-2.5 text-xs sm:text-sm text-gray-400 mb-6 sm:mb-8">
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Разработка с нуля (Web / App / Bot)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Интеграция AI (ChatGPT / LLM)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> Персональный менеджер проекта</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-purpleLight text-xs"></i> NDA и закрытый код</li>
-                    </ul>
-                </div>
-                <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="w-full text-center text-xs font-heading font-medium border border-white/10 py-3.5 rounded-xl text-gray-300 block bg-white/5 sm:bg-transparent">Связаться</a>
-            </div>
-        </div>
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <span class="section-label">ABOUT</span>
     </div>
-</section>
+    <h2 class="section-title" data-title><span>Человек<br>за кодом</span></h2>
 
-<section id="community" class="py-16 sm:py-32 relative z-10 bg-cyberBlack/60 border-t border-white/5">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6 sm:space-y-8 reveal">
-        <h2 class="font-heading font-black text-2xl sm:text-5xl uppercase leading-tight">КИБЕР-ПРОСТРАНСТВО <br class="sm:hidden"><span class="text-cyber-gradient">NORULES</span></h2>
-        <p class="text-gray-400 max-w-2xl mx-auto font-light text-sm sm:text-base leading-relaxed">
-            Вы можете напрямую связаться со мной через цифровые хабы, следить за апдейтами на YouTube или поддержать разработку коином.
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Мне 17 лет, я студент 2 курса. Мой путь в разработке начался около
+          трёх лет назад, и каждый день я модифицирую и улучшаю свой стек.
         </p>
-        <div class="flex flex-col sm:flex-row justify-center gap-4 pt-2">
-            <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl glass-panel text-sm font-medium hover:text-purpleLight">
-                <i class="fab fa-telegram text-xl"></i> Telegram Канал
-            </a>
-            <a href="https://www.donationalerts.com/r/norulesss" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-purpleDark/20 border border-purpleLight/30 text-purpleLight text-sm font-medium transition-all">
-                <i class="fas fa-wallet text-xl"></i> DonationAlerts Node
-            </a>
+        <p>
+          Фокусируюсь на создании чистого, модульного кода, который решает
+          реальные задачи. Параллельно погружаюсь в геймдев-инженерию на базе
+          экосистемы Unity.
+        </p>
+        <p class="about-quote">
+          Не просто пишу код — проектирую системы, которые работают.
+        </p>
+      </div>
+
+      <div class="terminal reveal" id="terminal">
+        <div class="terminal-bar">
+          <span class="terminal-dot r"></span>
+          <span class="terminal-dot y"></span>
+          <span class="terminal-dot g"></span>
+          <span class="terminal-path">~/norules/system.descriptor</span>
         </div>
+        <div class="terminal-body">
+          <div class="terminal-line"><span class="terminal-key">[OS]</span><span class="terminal-val">Windows 10</span></div>
+          <div class="terminal-line"><span class="terminal-key">[LANG]</span><span class="terminal-val">Русский (RU)</span></div>
+          <div class="terminal-line"><span class="terminal-key">[IDE]</span><span class="terminal-val">CLion / PyCharm</span></div>
+          <div class="terminal-line"><span class="terminal-key">[STATUS]</span><span class="terminal-val">Постоянное обучение</span></div>
+          <div class="terminal-line"><span class="terminal-key">[FOCUS]</span><span class="terminal-val">Python · C++ · Unity · AI</span></div>
+          <div class="terminal-line"><span class="terminal-key">&gt;</span><span class="terminal-cursor">▮</span></div>
+        </div>
+      </div>
     </div>
+  </div>
 </section>
 
-<footer class="py-8 sm:py-12 relative z-10 border-t border-white/5 bg-cyberDark">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-        <div class="font-heading font-bold tracking-widest text-xs sm:text-sm text-gray-500 text-center sm:text-left">NORULES <span class="text-purpleLight">© 2026</span></div>
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <span class="section-label">STACK</span>
     </div>
+    <h2 class="section-title" data-title><span>Стек и<br>ремесло</span></h2>
+
+    <div class="bento">
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/>
+            <path d="M16 3h1a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0-2 2v5a2 2 0 0 1-2 2h-1"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">Python-скрипты</h3>
+        <p class="bento-desc">Автоматизация рутины, парсинг, Telegram/Discord-боты и бэкенд-решения. Асинхронный код, чистые абстракции, читаемая логика.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">Unity &amp; C#</h3>
+        <p class="bento-desc">Игровые механики, интерактивные пространства, ООП-концепции.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <polyline points="16 18 22 12 16 6"/>
+            <polyline points="8 6 2 12 8 18"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">C++</h3>
+        <p class="bento-desc">Алгоритмы, производительность, память, ООП.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <path d="M12 2a4 4 0 0 0-4 4c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2 4 4 0 0 0-4-4Z"/>
+            <path d="M12 22a4 4 0 0 0 4-4c0-1.1-.9-2-2-2h-4a2 2 0 0 0-2 2 4 4 0 0 0 4 4Z"/>
+            <path d="M2 12a4 4 0 0 0 4 4c1.1 0 2-.9 2-2V10a2 2 0 0 0-2-2 4 4 0 0 0-4 4Z"/>
+            <path d="M22 12a4 4 0 0 0-4-4c-1.1 0-2 .9-2 2v4a2 2 0 0 0 2 2 4 4 0 0 0 4-4Z"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">AI Integrations</h3>
+        <p class="bento-desc">Сторонние нейросетевые API, умные ассистенты.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">Сайты</h3>
+        <p class="bento-desc">Вёрстка, домен, хостинг, SSL, публикация.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <line x1="8" y1="21" x2="16" y2="21"/>
+            <line x1="12" y1="17" x2="12" y2="21"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">Windows-приложения</h3>
+        <p class="bento-desc">Десктопные утилиты, интерфейсы, установщики.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <rect x="5" y="2" width="14" height="20" rx="2"/>
+            <line x1="12" y1="18" x2="12.01" y2="18"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">Android</h3>
+        <p class="bento-desc">Экраны, логика, работа с API, сборка APK/AAB.</p>
+      </article>
+
+      <article class="bento-item">
+        <div class="bento-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </div>
+        <h3 class="bento-title">Доработка чужого кода</h3>
+        <p class="bento-desc">Разбор существующих проектов: исправление багов, рефакторинг, оптимизация, добавление новых фич. Работаю с legacy и проектами, где документации давно нет — читаю код, восстанавливаю логику, выстраиваю структуру.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects-section" id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">03</span>
+      <span class="section-label">WORK</span>
+    </div>
+    <h2 class="section-title" data-title><span>Архитектурные<br>решения</span></h2>
+  </div>
+
+  <div class="stack">
+
+    <div class="stack-item">
+      <article class="stack-card">
+        <div class="stack-card-inner">
+          <div class="stack-visual stack-visual--nexis">
+            <img src="images/nexis.jpg" alt="Nexis AI" class="stack-visual-img" loading="lazy">
+          </div>
+          <div class="stack-body">
+            <span class="stack-tag">C++ // NEURAL NETWORK</span>
+            <h3 class="stack-title">Nexis AI</h3>
+            <p class="stack-desc">
+              Продвинутый голосовой ассистент следующего поколения на базе
+              высокопроизводительного ядра C++. Локально развёрнутые свёрточные
+              нейросети для распознавания речи с минимальным временем отклика.
+            </p>
+            <a href="https://nexis-ai.ru" target="_blank" rel="noopener" class="stack-link">nexis-ai.ru</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="stack-item">
+      <article class="stack-card">
+        <div class="stack-card-inner">
+          <div class="stack-visual stack-visual--cortex">
+            <img src="images/cortex.jpg" alt="Cortex AI" class="stack-visual-img" loading="lazy">
+          </div>
+          <div class="stack-body">
+            <span class="stack-tag">PYTHON // API INTEGRATION</span>
+            <h3 class="stack-title">Cortex AI</h3>
+            <p class="stack-desc">
+              Модульный интеллектуальный голосовой ассистент, полностью
+              спроектированный на экосистеме Python. Интегрирует передовые
+              языковые API-модели, обеспечивая гибкий контекстный диалог.
+            </p>
+            <a href="https://artem-norules.github.io/projects.html" target="_blank" rel="noopener" class="stack-link">projects.html</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="stack-item">
+      <article class="stack-card">
+        <div class="stack-card-inner">
+          <div class="stack-visual stack-visual--white">
+            <img src="images/whitebot.jpg" alt="White Bot" class="stack-visual-img stack-visual-img--round" loading="lazy">
+          </div>
+          <div class="stack-body">
+            <span class="stack-tag">BOT MODULE // ASYNCIO</span>
+            <h3 class="stack-title">White Bot</h3>
+            <p class="stack-desc">
+              Профессиональный асинхронный инструмент для модерации, защиты и
+              комплексного администрирования групповых чатов. Интеллектуальный
+              антиспам, варны, муты, баны и федерации чёрных списков.
+            </p>
+            <a href="https://t.me/white_kmbot" target="_blank" rel="noopener" class="stack-link">@white_kmbot</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="stack-item">
+      <article class="stack-card">
+        <div class="stack-card-inner">
+          <div class="stack-visual stack-visual--neural">
+            <img src="images/deepseek.jpg" alt="DeepSeek · Gemini · Grok 4" class="stack-visual-img stack-visual-img--round" loading="lazy">
+          </div>
+          <div class="stack-body">
+            <span class="stack-tag">MULTI-API // GATEWAY</span>
+            <h3 class="stack-title">DeepSeek · Gemini · Grok 4</h3>
+            <p class="stack-desc">
+              Универсальный шлюз нейросетевых экосистем, объединяющий передовые
+              языковые модели в едином интерфейсе Telegram. Высокоскоростной
+              доступ к архитектурам ИИ для написания и рефакторинга кода.
+            </p>
+            <a href="https://t.me/norulesdeepseek_bot" target="_blank" rel="noopener" class="stack-link">@norulesdeepseek_bot</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">04</span>
+      <span class="section-label">PRICING</span>
+    </div>
+    <h2 class="section-title" data-title><span>Форматы<br>сотрудничества</span></h2>
+
+    <div class="pricing-grid">
+
+      <article class="price-card tilt">
+        <span class="price-label">LIGHT CORE</span>
+        <h3 class="price-name">Базовый</h3>
+        <div class="price-value">от 490 ₽</div>
+        <ul class="price-list">
+          <li>Скрипт под ключ за 3 дня</li>
+          <li>Интеграция с 1 сервисом</li>
+          <li>Гарантия 1 месяц</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Выбрать</a>
+      </article>
+
+      <article class="price-card featured tilt">
+        <span class="price-badge">RECOMMENDED</span>
+        <span class="price-label">ADVANCED AGENT</span>
+        <h3 class="price-name">Полная автоматизация</h3>
+        <div class="price-value">Обсуждаемо</div>
+        <ul class="price-list">
+          <li>Автоматизация рутины (20+ ч/мес)</li>
+          <li>Интеграция с CRM / БД</li>
+          <li>Настройка под бизнес-процесс</li>
+          <li>Приоритетная поддержка</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Обсудить</a>
+      </article>
+
+      <article class="price-card tilt">
+        <span class="price-label">CUSTOM SPACE</span>
+        <h3 class="price-name">Индивидуальный</h3>
+        <div class="price-value">По ТЗ</div>
+        <ul class="price-list">
+          <li>Разработка с нуля (Web/App/Bot)</li>
+          <li>Интеграция AI (LLM)</li>
+          <li>Персональный менеджер</li>
+          <li>NDA и закрытый код</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Запросить</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="section-num">05</span>
+      <span class="section-label">CONTACT</span>
+    </div>
+
+    <h2 class="contact-lead reveal">
+      Есть идея?<br>
+      <span class="purple">Давай обсудим.</span>
+    </h2>
+
+    <div class="contact-list">
+      <a href="https://t.me/exeik" target="_blank" rel="noopener" class="contact-link">
+        <span class="contact-num">01</span>
+        <span class="contact-name">Telegram</span>
+        <span class="contact-handle">@exeik</span>
+        <span class="contact-arrow">↗</span>
+      </a>
+      <a href="mailto:artemkosakovic@gmail.com" class="contact-link">
+        <span class="contact-num">02</span>
+        <span class="contact-name">Email</span>
+        <span class="contact-handle">artemkosakovic@gmail.com</span>
+        <span class="contact-arrow">↗</span>
+      </a>
+      <a href="https://github.com/artem-norules" target="_blank" rel="noopener" class="contact-link">
+        <span class="contact-num">03</span>
+        <span class="contact-name">GitHub</span>
+        <span class="contact-handle">artem-norules</span>
+        <span class="contact-arrow">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">NORULES<span style="color:var(--purple-2)">.</span></span>
+    <span class="footer-center">© 2026 Артём Кузьмин · Код, который работает</span>
+    <span class="footer-right">artem-norules.github.io</span>
+  </div>
 </footer>
 
 <script src="js/main.js"></script>
-<script src="js/avatar.js"></script>
 </body>
 </html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Norules | 404 Страница не найдена</title>
+    <link rel="icon" href="logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        heading: ['Unbounded', 'sans-serif'],
+                    },
+                    colors: {
+                        cyberDark: '#0b090c',
+                        cyberBlack: '#0D0D0D',
+                        purpleDark: '#4b31a2',
+                        purpleMid: '#6244c4',
+                        purpleLight: '#785bda',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://artem-norules.github.io/#website",
+          "url": "https://artem-norules.github.io/",
+          "name": "Norules",
+          "description": "Портфолио разработчика Python, Unity, C++ и ИИ — Артем Норулес (Norules).",
+          "inLanguage": "ru-RU",
+          "publisher": {
+            "@id": "https://artem-norules.github.io/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://artem-norules.github.io/#person",
+          "name": "Артем Кузьмин",
+          "alternateName": ["Norules", "Артем Норулес", "Artem Norules"],
+          "url": "https://artem-norules.github.io/",
+          "image": "https://artem-norules.github.io/logo.jpg",
+          "jobTitle": "Python / Unity / C++ Developer",
+          "description": "17-летний разработчик: Python-скрипты, Telegram-боты, Unity, C++, AI-интеграции, сайты и приложения.",
+          "knowsAbout": [
+            "Python",
+            "Unity",
+            "C++",
+            "C#",
+            "Telegram Bots",
+            "AI integrations",
+            "Android",
+            "Windows applications",
+            "Web development"
+          ],
+          "sameAs": [
+            "https://github.com/Artem-norules",
+            "https://t.me/NorulesHu",
+            "https://www.youtube.com/@Norules_OfficialChannel",
+            "https://www.tiktok.com/@norulesss1"
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+<div id="pageTransition" class="fixed inset-0 bg-[#0b090c] z-[9999] flex flex-col items-center justify-center transition-opacity duration-500 opacity-100 pointer-events-none">
+    <div class="w-12 h-12 border-4 border-purpleDark border-t-purpleLight rounded-full animate-spin mb-4"></div>
+    <div class="text-purpleLight font-heading text-xs uppercase tracking-[0.3em] animate-pulse">Establishing Node...</div>
+</div>
+
+<canvas id="particleCanvas" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
+
+<div id="sideMenu" class="fixed top-0 right-0 h-full w-full sm:w-80 z-[100] translate-x-full transition-transform duration-500 ease-out p-6 sm:p-8 flex flex-col justify-between" style="background: rgba(11, 9, 12, 0.95); backdrop-filter: blur(24px); border-left: 1px solid rgba(120, 91, 218, 0.2);">
+    <div>
+        <div class="flex justify-between items-center border-b border-white/10 pb-6 mb-6">
+            <span class="font-heading font-bold text-sm tracking-widest text-white">МАРШРУТИЗАЦИЯ</span>
+            <button id="closeMenuBtn" class="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 hover:border-purpleLight/50 text-gray-400 hover:text-white transition-all" aria-label="Закрыть меню">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="space-y-3">
+            <a href="index.html" class="flex items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all">
+                <i class="fas fa-home"></i> Главная
+            </a>
+            <a href="projects.html" class="flex items-center gap-4 p-3.5 rounded-xl border border-white/5 bg-white/0 hover:bg-white/5 text-gray-400 hover:text-white font-heading font-medium text-xs sm:text-sm transition-all">
+                <i class="fas fa-project-diagram"></i> Мои Проекты
+            </a>
+        </nav>
+    </div>
+    <div class="space-y-4 border-t border-white/5 pt-6">
+        <div class="sm:hidden">
+            <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="w-full block text-center text-[11px] font-heading font-medium border border-white/10 px-4 py-3 rounded-xl text-gray-300">
+                Связаться
+            </a>
+        </div>
+        <div class="text-[10px] font-mono text-gray-500 text-center">
+            SYSTEM NODE: ACTIVE // LINK DEPLOYED
+        </div>
+    </div>
+</div>
+
+<header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-white/0 bg-transparent py-4 sm:py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <a href="index.html" class="font-heading font-bold text-lg sm:text-xl tracking-wider text-white flex items-center gap-2">
+            NORULES<span class="text-cyber-gradient font-black">.</span>
+        </a>
+
+        <div class="flex items-center gap-4">
+            <a href="https://t.me/NorulesHu" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-block text-xs font-heading font-medium border border-white/10 hover:border-purpleLight/50 px-5 py-2.5 rounded-full transition-all text-gray-300 hover:text-white backdrop-blur-md">
+                Связаться
+            </a>
+            <button id="menuBtn" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:border-purpleLight/50 flex items-center justify-center text-gray-300 hover:text-white transition-all backdrop-blur-md" aria-label="Открыть меню">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="relative min-h-screen flex items-center justify-center pt-24 pb-16 z-10">
+    <div class="max-w-xl mx-auto px-4 text-center space-y-8">
+        <div class="relative inline-block">
+            <h1 class="font-heading glitch text-7xl sm:text-9xl tracking-tighter text-white">404</h1>
+            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-purpleDark via-purpleMid to-purpleLight opacity-20 blur-xl"></div>
+        </div>
+
+        <div class="space-y-3">
+            <div class="text-purpleLight font-heading text-[10px] sm:text-xs uppercase tracking-widest mb-1.5">// ОШИБКА: СБОЙ МАРШРУТИЗАЦИИ</div>
+            <h2 class="font-heading font-black text-2xl sm:text-4xl uppercase leading-tight">Страница не найдена</h2>
+            <p class="text-gray-400 font-light text-sm sm:text-base leading-relaxed">
+                Запрашиваемая вами страница не существует в сети, была перемещена в закрытый контур или полностью стёрта из базы данных.
+            </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+            <a href="index.html" class="w-full sm:w-auto inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl bg-cyber-gradient font-heading font-medium text-sm transition-all hover:scale-105 group">
+                Главная страница <i class="fas fa-home text-xs transform group-hover:scale-110 transition-transform"></i>
+            </a>
+            <a href="projects.html" class="w-full sm:w-auto inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl glass-panel font-heading font-medium text-sm transition-all hover:scale-105 group hover:text-purpleLight">
+                Мои Проекты <i class="fas fa-project-diagram text-xs transform group-hover:scale-110 transition-transform"></i>
+            </a>
+        </div>
+    </div>
+</main>
+
+<footer class="py-8 sm:py-12 relative z-10 border-t border-white/5 bg-cyberDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+        <div class="font-heading font-bold tracking-widest text-xs sm:text-sm text-gray-500 w-full text-center sm:text-left">NORULES <span class="text-purpleLight">© 2026</span></div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
